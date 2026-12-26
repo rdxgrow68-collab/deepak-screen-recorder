@@ -104,6 +104,8 @@
 .method public final g(IIII)Landroid/media/AudioRecord;
     .locals 7
 
+    mul-int/lit8 p4, p4, 0x4
+
     sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
 
     const/16 v1, 0x17
@@ -219,7 +221,7 @@
 
     if-eq v0, v1, :cond_5
 
-    mul-int/lit8 v0, v0, 0x4
+    div-int/lit8 v0, v0, 0x2
 
     iget-object v1, p0, Lp8/f;->e:Landroid/media/AudioRecord;
     :try_end_0

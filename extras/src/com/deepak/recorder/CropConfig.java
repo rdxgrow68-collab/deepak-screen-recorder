@@ -193,7 +193,7 @@ public final class CropConfig {
     }
 
     public static int getAudioBitrate(int originalBitrate) {
-        return Math.max(originalBitrate, 192000);
+        return Math.max(originalBitrate, 128000);
     }
 
     public static void applyCropMatrix(float[] texMatrix) {
