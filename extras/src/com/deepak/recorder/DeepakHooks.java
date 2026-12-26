@@ -82,27 +82,47 @@ public final class DeepakHooks {
 
     private static void showShortVideoDialog(final Activity activity, final TextView pill) {
         final int current = CropConfig.getMode(activity);
+        final int[] modeValues = new int[]{
+                CropConfig.MODE_FULL,
+                CropConfig.MODE_SHORTS_9_16,
+                CropConfig.MODE_SHORTS_ZOOM_120,
+                CropConfig.MODE_SHORTS_ZOOM_135,
+                CropConfig.MODE_SQUARE_1_1,
+                CropConfig.MODE_CUSTOM,
+                -1
+        };
         final String[] options = new String[]{
                 "Full Screen (Default)",
-                "9:16 Shorts (Vertical Center)",
+                "9:16 Shorts (1.0x Center)",
+                "9:16 Shorts (Zoom 1.20x - No Gaps)",
+                "9:16 Shorts (Zoom 1.35x - Tight)",
                 "1:1 Square (Center)",
                 "Custom Size Box (Draw Area)",
                 "🔄 Check for App Updates"
         };
 
+        int checked = 0;
+        for (int i = 0; i < modeValues.length; i++) {
+            if (modeValues[i] == current) {
+                checked = i;
+                break;
+            }
+        }
+
         new AlertDialog.Builder(activity)
                 .setTitle("🎬 Recording Size Mode")
-                .setSingleChoiceItems(options, current, (dialog, which) -> {
+                .setSingleChoiceItems(options, checked, (dialog, which) -> {
                     dialog.dismiss();
-                    if (which == 4) {
+                    int chosen = modeValues[which];
+                    if (chosen == -1) {
                         DeepakAppUpdater.checkForUpdate(activity, true);
                         return;
                     }
-                    if (which == CropConfig.MODE_CUSTOM) {
+                    if (chosen == CropConfig.MODE_CUSTOM) {
                         showCustomCropOverlay(activity, pill);
                         return;
                     }
-                    CropConfig.saveMode(activity, which);
+                    CropConfig.saveMode(activity, chosen);
                     updatePillText(activity, pill);
                     Toast.makeText(activity, "Mode set: " + CropConfig.getModeLabel(activity), Toast.LENGTH_SHORT).show();
                 })

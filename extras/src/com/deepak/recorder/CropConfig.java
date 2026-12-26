@@ -16,6 +16,8 @@ public final class CropConfig {
     public static final int MODE_SHORTS_9_16 = 1;
     public static final int MODE_SQUARE_1_1 = 2;
     public static final int MODE_CUSTOM = 3;
+    public static final int MODE_SHORTS_ZOOM_120 = 4;
+    public static final int MODE_SHORTS_ZOOM_135 = 5;
 
     private static volatile int sMode = MODE_FULL;
     private static volatile float sSavedLeft = 0f;
@@ -101,6 +103,10 @@ public final class CropConfig {
         switch (sMode) {
             case MODE_SHORTS_9_16:
                 return "9:16 Shorts";
+            case MODE_SHORTS_ZOOM_120:
+                return "9:16 Zoom 1.2x";
+            case MODE_SHORTS_ZOOM_135:
+                return "9:16 Zoom 1.35x";
             case MODE_SQUARE_1_1:
                 return "1:1 Square";
             case MODE_CUSTOM:
@@ -132,18 +138,36 @@ public final class CropConfig {
         }
 
         float l = 0f, t = 0f, r = 1f, b = 1f;
-        if (sMode == MODE_SHORTS_9_16) {
+        if (sMode == MODE_SHORTS_9_16 || sMode == MODE_SHORTS_ZOOM_120 || sMode == MODE_SHORTS_ZOOM_135) {
             float targetAspect = 9f / 16f;
             float currentAspect = (float) fullW / (float) fullH;
+            float wNorm = 1f;
+            float hNorm = 1f;
             if (currentAspect > targetAspect) {
-                float wNorm = targetAspect / currentAspect;
-                l = (1f - wNorm) * 0.5f;
-                r = l + wNorm;
+                wNorm = targetAspect / currentAspect;
             } else {
-                float hNorm = currentAspect / targetAspect;
-                t = (1f - hNorm) * 0.5f;
-                b = t + hNorm;
+                hNorm = currentAspect / targetAspect;
             }
+            int ew = Math.max(64, (Math.round(fullW * wNorm) + 1) & ~1);
+            int eh = Math.max(64, (Math.round(fullH * hNorm) + 1) & ~1);
+            if (ew > fullW) ew = fullW & ~1;
+            if (eh > fullH) eh = fullH & ~1;
+            sEncWidth = ew;
+            sEncHeight = eh;
+
+            float zoom = (sMode == MODE_SHORTS_ZOOM_120) ? 1.20f : (sMode == MODE_SHORTS_ZOOM_135 ? 1.35f : 1.0f);
+            float zw = wNorm / zoom;
+            float zh = hNorm / zoom;
+            l = (1f - zw) * 0.5f;
+            r = l + zw;
+            t = (1f - zh) * 0.5f;
+            b = t + zh;
+
+            sActiveLeft = l;
+            sActiveTop = t;
+            sActiveRight = r;
+            sActiveBottom = b;
+            return;
         } else if (sMode == MODE_SQUARE_1_1) {
             if (fullW > fullH) {
                 float wNorm = (float) fullH / (float) fullW;
