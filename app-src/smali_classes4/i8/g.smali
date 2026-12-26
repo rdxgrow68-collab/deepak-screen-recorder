@@ -1007,6 +1007,10 @@
 
     iget v6, v1, Li8/g;->o:I
 
+    invoke-static {v6}, Lcom/deepak/recorder/CropConfig;->getAudioBitrate(I)I
+
+    move-result v6
+
     invoke-direct {v2, v4, v5, v6}, Lx7/a;-><init>(III)V
 
     iput-object v2, v1, Li8/g;->B:Lx7/b;

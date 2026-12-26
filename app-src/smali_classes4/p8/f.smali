@@ -219,7 +219,7 @@
 
     if-eq v0, v1, :cond_5
 
-    div-int/lit8 v0, v0, 0x2
+    mul-int/lit8 v0, v0, 0x4
 
     iget-object v1, p0, Lp8/f;->e:Landroid/media/AudioRecord;
     :try_end_0

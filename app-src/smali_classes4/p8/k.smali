@@ -20,6 +20,8 @@
 
     const/16 v0, 0x8
 
+    const/4 p4, 0x0
+
     invoke-direct {p0, p1, v0, p3, p4}, Lp8/f;-><init>(Landroid/content/Context;IIZ)V
 
     iput-object p2, p0, Lp8/k;->h:Landroid/media/projection/MediaProjection;

@@ -192,6 +192,10 @@ public final class CropConfig {
         return (sMode != MODE_FULL && sFullHeight > 0) ? sFullHeight : h;
     }
 
+    public static int getAudioBitrate(int originalBitrate) {
+        return Math.max(originalBitrate, 192000);
+    }
+
     public static void applyCropMatrix(float[] texMatrix) {
         if (sMode == MODE_FULL || texMatrix == null || texMatrix.length < 16) return;
         float cropW = sActiveRight - sActiveLeft;
