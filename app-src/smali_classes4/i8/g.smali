@@ -876,6 +876,16 @@
 
     iget v5, v1, Li8/g;->e:I
 
+    invoke-static {v15, v5}, Lcom/deepak/recorder/CropConfig;->beginSession(II)V
+
+    invoke-static {v15}, Lcom/deepak/recorder/CropConfig;->getEncoderWidth(I)I
+
+    move-result v15
+
+    invoke-static {v5}, Lcom/deepak/recorder/CropConfig;->getEncoderHeight(I)I
+
+    move-result v5
+
     iget v6, v1, Li8/g;->f:I
 
     iget v7, v1, Li8/g;->g:I
