@@ -1,0 +1,18 @@
+.class public interface abstract Lkotlin/reflect/KParameter;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lvd/a;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lkotlin/reflect/KParameter$Kind;
+    }
+.end annotation
+
+
+# virtual methods
+.method public abstract getType()Lvd/o;
+.end method

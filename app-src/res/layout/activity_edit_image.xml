@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_tool_bar" />
+    <FrameLayout android:background="@color/edit_image_bg" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <com.tianxingjian.screenshot.ui.view.CropView android:id="@id/cropView" android:padding="8.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <TextView android:textColor="@color/white" android:gravity="center" android:id="@id/guide_crop" android:background="#60000000" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/drag_to_select_crop_area" />
+        <com.tianxingjian.screenshot.ui.view.RotateImageView android:id="@id/rotateView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <com.tianxingjian.screenshot.ui.view.MosaicView android:id="@id/mosaic_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ImageView android:id="@id/original_image" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <View android:background="@drawable/shape_ele_top_4dp" android:layout_width="match_parent" android:layout_height="6.0dp" />
+    </FrameLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_crop_actions" android:background="#f7f7f7" android:visibility="gone" android:layout_width="match_parent" android:layout_height="55.0dp" android:paddingStart="16.0dp" android:paddingEnd="16.0dp">
+        <TextView android:textSize="11.0sp" android:textColor="@color/selector_edit_image_reset_text" android:gravity="center" android:id="@id/btn_crop_reset" android:background="@drawable/selector_edit_image_reset_bg" android:layout_width="50.0dp" android:layout_height="25.0dp" android:text="@string/reset" android:layout_marginEnd="8.0dp" />
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_no_rate" android:background="@drawable/ripple_normal_bg" android:padding="2.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="22.0dp">
+            <ImageView android:padding="3.5dp" android:layout_width="25.0dp" android:layout_height="25.0dp" android:src="@drawable/selector_edit_image_norate" />
+            <TextView android:textSize="9.0sp" android:textColor="@color/selector_edit_image_rate_text" android:gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/no_rate" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_rate_1_1" android:background="@drawable/ripple_normal_bg" android:padding="2.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="22.0dp">
+            <ImageView android:padding="3.5dp" android:layout_width="25.0dp" android:layout_height="25.0dp" android:src="@drawable/selector_edit_image_rate" />
+            <TextView android:textSize="9.0sp" android:textColor="@color/selector_edit_image_rate_text" android:gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1:1" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_rate_4_3" android:background="@drawable/ripple_normal_bg" android:padding="2.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="22.0dp">
+            <ImageView android:paddingLeft="1.5dp" android:paddingTop="4.0dp" android:paddingRight="1.5dp" android:paddingBottom="4.0dp" android:layout_width="25.0dp" android:layout_height="25.0dp" android:src="@drawable/selector_edit_image_rate" />
+            <TextView android:textSize="9.0sp" android:textColor="@color/selector_edit_image_rate_text" android:gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="4:3" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_rate_16_9" android:background="@drawable/ripple_normal_bg" android:padding="2.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageView android:paddingLeft="0.5dp" android:paddingTop="6.0dp" android:paddingRight="0.5dp" android:paddingBottom="6.0dp" android:layout_width="25.0dp" android:layout_height="25.0dp" android:src="@drawable/selector_edit_image_rate" />
+            <TextView android:textSize="9.0sp" android:textColor="@color/selector_edit_image_rate_text" android:gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="16:9" />
+        </LinearLayout>
+        <TextView android:textSize="11.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/btn_crop" android:background="@drawable/selector_edit_image_crop_bg" android:layout_width="65.0dp" android:layout_height="25.0dp" android:text="@string/do_crop" android:layout_marginStart="8.0dp" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_rotate_actions" android:background="#f7f7f7" android:paddingLeft="16.0dp" android:paddingTop="9.0dp" android:paddingRight="16.0dp" android:paddingBottom="9.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="55.0dp" android:paddingStart="16.0dp" android:paddingEnd="16.0dp">
+        <TextView android:textSize="11.0sp" android:textColor="@color/selector_edit_image_reset_text" android:gravity="center" android:id="@id/btn_rotate_reset" android:background="@drawable/selector_edit_image_reset_bg" android:layout_width="50.0dp" android:layout_height="25.0dp" android:text="@string/reset" android:layout_marginEnd="20.0dp" />
+        <ImageView android:id="@id/ic_rotate" android:background="@drawable/ripple_normal_bg" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/selector_rotate_image" android:layout_weight="1.0" />
+        <ImageView android:id="@id/ic_reversal_level" android:background="@drawable/ripple_normal_bg" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/selector_reversal_level_image" android:layout_weight="1.0" />
+        <ImageView android:id="@id/ic_reversal_vertical" android:background="@drawable/ripple_normal_bg" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/selector_reversal_vertical_image" android:layout_weight="1.0" />
+        <TextView android:textSize="11.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/btn_rotate" android:background="@drawable/selector_edit_image_crop_bg" android:layout_width="65.0dp" android:layout_height="25.0dp" android:text="@string/done" android:layout_marginStart="20.0dp" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_mosaic_actions" android:background="#f7f7f7" android:visibility="gone" android:layout_width="match_parent" android:layout_height="55.0dp" android:paddingStart="16.0dp" android:paddingEnd="16.0sp">
+        <TextView android:textSize="11.0sp" android:textColor="@color/selector_edit_image_reset_text" android:gravity="center" android:id="@id/btn_mosaic_reset" android:background="@drawable/selector_edit_image_reset_bg" android:layout_width="50.0dp" android:layout_height="25.0dp" android:text="@string/reset" />
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp">
+            <ImageView android:id="@id/btn_mosaic_eraser" android:background="@drawable/ripple_normal_bg" android:padding="5.0dp" android:layout_width="35.0dp" android:layout_height="35.0dp" android:src="@drawable/selector_mosaic_eraser" android:layout_centerVertical="true" android:layout_marginEnd="10.0dp" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/mosaic_list" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_toEndOf="@id/btn_mosaic_eraser" />
+        </RelativeLayout>
+        <TextView android:textSize="11.0sp" android:textColor="@color/white" android:gravity="center" android:layout_gravity="end|center" android:id="@id/btn_mosaic_save" android:background="@drawable/selector_edit_image_crop_bg" android:layout_width="65.0dp" android:layout_height="25.0dp" android:text="@string/save" android:layout_alignParentEnd="true" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:background="@color/white" android:layout_width="match_parent" android:layout_height="70.0dp">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_switch_crop" android:background="@drawable/ripple_normal_bg" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginEnd="50.0dp">
+            <ImageView android:layout_width="25.0dp" android:layout_height="25.0dp" android:src="@drawable/selector_edit_image_switch_crop" />
+            <TextView android:textSize="10.0sp" android:textColor="@color/selector_edit_image_rate_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/crop" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_switch_rotate" android:background="@drawable/ripple_normal_bg" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="wrap_content" android:layout_height="match_parent">
+            <ImageView android:layout_width="25.0dp" android:layout_height="25.0dp" android:src="@drawable/selector_edit_image_switch_rate" />
+            <TextView android:textSize="10.0sp" android:textColor="@color/selector_edit_image_rate_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rotate" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_switch_mosaic" android:background="@drawable/ripple_normal_bg" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginStart="50.0dp">
+            <ImageView android:layout_width="25.0dp" android:layout_height="25.0dp" android:src="@drawable/selector_edit_image_switch_mosaic" />
+            <TextView android:textSize="10.0sp" android:textColor="@color/selector_edit_image_rate_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mosaic" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

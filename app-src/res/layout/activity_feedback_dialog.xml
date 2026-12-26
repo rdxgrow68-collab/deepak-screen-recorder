@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="检测到您在录制过程中出现问题,建议做以下操作以解决" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+        <TextView android:textSize="14.0sp" android:textColor="#66000000" android:id="@id/see_help" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="查看帮助" android:layout_marginEnd="24.0dp" android:layout_toStartOf="@id/feedback" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/colorPrimary" android:id="@id/feedback" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="反馈" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</androidx.appcompat.widget.LinearLayoutCompat>

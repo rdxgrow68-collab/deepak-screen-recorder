@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/shape_guide_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="20.0sp" android:textColor="#fff" android:gravity="center_horizontal" android:id="@id/tv0" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:text="@string/please_lock_the_app" />
+    <TextView android:textSize="13.0sp" android:textColor="#fff" android:gravity="center_horizontal" android:id="@id/tv3" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/why_lock_app_desc" android:layout_below="@id/tv0" />
+    <ImageView android:id="@id/imageView" android:layout_width="269.0dp" android:layout_height="414.0dp" android:src="@drawable/iv_guide_lock_app" android:layout_below="@id/tv3" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="15.0sp" android:textColor="#fff" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="238.0dp" android:layout_marginBottom="18.0dp" android:maxWidth="150.0dp" android:text="@string/lock_app_step1_oppo" android:layout_alignRight="@id/imageView" android:layout_alignBottom="@id/imageView" />
+    <TextView android:textSize="15.0sp" android:textColor="#fff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="225.0dp" android:layout_marginTop="206.0dp" android:layout_marginRight="2.0dp" android:maxWidth="150.0dp" android:text="@string/lock_app_step2_oppo" android:layout_alignLeft="@id/imageView" android:layout_alignTop="@id/imageView" />
+</RelativeLayout>

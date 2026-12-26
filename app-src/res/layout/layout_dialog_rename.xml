@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:padding="@dimen/dialog_rename_padding" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/dialog_rename_title" android:id="@id/dialog_rename_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/dialog_rename_title" />
+    <EditText android:textColor="@color/white" android:id="@id/dialog_rename_edit" android:background="@drawable/dialog_rename_edit_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:maxLines="5" android:layout_below="@id/dialog_rename_title" />
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_below="@id/dialog_rename_edit" android:layout_alignParentEnd="true">
+        <TextView android:textSize="@dimen/dialog_rename_button" android:gravity="center" android:id="@id/dialog_cancel" android:padding="@dimen/dialog_rename_button_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dialog_cancel" android:layout_alignParentStart="true" />
+        <TextView android:textSize="@dimen/dialog_rename_button" android:textColor="@color/colorPrimary" android:gravity="center" android:id="@id/dialog_confirm" android:padding="@dimen/dialog_rename_button_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dialog_confirm" android:layout_marginStart="@dimen/dialog_rename_button_margin_left" android:layout_toEndOf="@id/dialog_cancel" />
+    </RelativeLayout>
+</RelativeLayout>

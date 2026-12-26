@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/shape_dialog_bg" android:paddingLeft="24.0dp" android:paddingTop="8.0dp" android:paddingRight="24.0dp" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="8.0dp" android:minWidth="112.0dp" android:elevation="6.0dp">
+        <TextView android:textSize="16.0sp" android:textColor="@color/textColorPrimaryDark" android:gravity="center_vertical" android:id="@id/home_item_add_audio" android:layout_width="match_parent" android:layout_height="48.0dp" android:maxWidth="220.0dp" android:text="@string/add_audio" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/textColorPrimaryDark" android:gravity="center_vertical" android:id="@id/home_item_compress_video" android:layout_width="match_parent" android:layout_height="48.0dp" android:maxWidth="220.0dp" android:text="@string/compress_video" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/textColorPrimaryDark" android:gravity="center_vertical" android:id="@id/home_item_to_gif" android:layout_width="match_parent" android:layout_height="48.0dp" android:maxWidth="220.0dp" android:text="@string/video_to_gif" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/textColorPrimaryDark" android:gravity="center_vertical" android:id="@id/home_item_rotate_video" android:layout_width="match_parent" android:layout_height="48.0dp" android:maxWidth="220.0dp" android:text="@string/rotate_video" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/textColorPrimaryDark" android:gravity="center_vertical" android:id="@id/home_item_copy_video" android:layout_width="match_parent" android:layout_height="48.0dp" android:maxWidth="220.0dp" android:text="@string/copy_to" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/textColorPrimaryDark" android:gravity="center_vertical" android:id="@id/home_item_details" android:layout_width="match_parent" android:layout_height="48.0dp" android:maxWidth="220.0dp" android:text="@string/file_details" />
+    </LinearLayout>
+</RelativeLayout>

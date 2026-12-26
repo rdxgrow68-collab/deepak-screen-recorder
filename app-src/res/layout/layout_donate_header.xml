@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="#cc000000" android:id="@id/upgrade_pro_description" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/upgrade_pro_description_gp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/white" android:layout_gravity="center_horizontal" android:background="@drawable/shape_upgrade_pro_function_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/upgrade_pro_function_introduction" android:drawablePadding="10.0dp" android:drawableStart="@drawable/ic_upgrade_pro_star" android:drawableEnd="@drawable/ic_upgrade_pro_star" />
+</LinearLayout>

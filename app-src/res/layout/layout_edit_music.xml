@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#f4f4f4" android:layout_width="match_parent" android:layout_height="70.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/ic_play" android:padding="6.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginTop="16.0dp" android:src="@drawable/ic_video_start" android:scaleType="center" android:layout_marginStart="26.0dp" />
+    <com.tianxingjian.screenshot.ui.view.TimePicker android:id="@id/timePicker" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="58.0dp" android:layout_marginBottom="4.0dp" android:layout_alignParentBottom="true" android:layout_marginEnd="18.0dp" android:layout_toEndOf="@id/ic_play" />
+    <View android:background="#e1e1e1" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_alignParentBottom="true" />
+</RelativeLayout>

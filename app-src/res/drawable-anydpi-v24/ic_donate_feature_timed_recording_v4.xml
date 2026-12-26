@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="41.0dp" android:width="41.0dp" android:viewportWidth="82.0" android:viewportHeight="82.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <group>
+        <clip-path android:pathData="M0,0h82v82h-82z" />
+        <path android:fillColor="@drawable/d_ic_donate_feature_timed_recording_v4__0" android:pathData="M41,68A27,27 0,0 1,21.908 21.908,27 27,0 1,1 60.092,60.092 26.824,26.824 0,0 1,41 68ZM36.691,28.129A2.574,2.574 0,0 0,34.12 30.7L34.12,42.8a7.463,7.463 0,0 0,7.454 7.455h10.79a2.572,2.572 0,1 0,0 -5.143L41.575,45.112A2.315,2.315 0,0 1,39.263 42.8L39.263,30.7A2.574,2.574 0,0 0,36.691 28.129Z" android:strokeColor="#00000000" android:strokeWidth="1.0" />
+    </group>
+</vector>

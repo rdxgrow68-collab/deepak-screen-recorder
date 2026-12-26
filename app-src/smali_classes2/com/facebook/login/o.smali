@@ -1,0 +1,39 @@
+.class public final synthetic Lcom/facebook/login/o;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lcom/facebook/internal/r0$b;
+
+
+# instance fields
+.field public final synthetic a:Lcom/facebook/login/p;
+
+.field public final synthetic b:Lcom/facebook/login/LoginClient$e;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/facebook/login/p;Lcom/facebook/login/LoginClient$e;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/facebook/login/o;->a:Lcom/facebook/login/p;
+
+    iput-object p2, p0, Lcom/facebook/login/o;->b:Lcom/facebook/login/LoginClient$e;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Landroid/os/Bundle;)V
+    .locals 2
+
+    iget-object v0, p0, Lcom/facebook/login/o;->a:Lcom/facebook/login/p;
+
+    iget-object v1, p0, Lcom/facebook/login/o;->b:Lcom/facebook/login/LoginClient$e;
+
+    invoke-static {v0, v1, p1}, Lcom/facebook/login/p;->E(Lcom/facebook/login/p;Lcom/facebook/login/LoginClient$e;Landroid/os/Bundle;)V
+
+    return-void
+.end method

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_tool_bar" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layoutDirection="ltr">
+        <View android:background="@drawable/shape_ele_top_4dp" android:layout_width="match_parent" android:layout_height="6.0dp" android:layout_alignParentTop="true" />
+        <ImageView android:id="@id/iv_ads" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/iv_why_show_ads" android:scaleType="fitXY" />
+        <TextView android:textSize="22.0sp" android:textColor="@color/white" android:gravity="center_horizontal" android:layout_width="180.0dp" android:layout_height="wrap_content" android:text="@string/translation_title" android:layout_centerVertical="true" android:lineSpacingExtra="12.0dp" android:layout_marginEnd="10.0dp" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:paddingTop="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="14.0sp" android:textColor="#333" android:autoLink="web" android:id="@id/tv_desc" android:paddingTop="10.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="@string/translation_description" android:lineSpacingExtra="8.0dp" android:paddingStart="13.0dp" android:paddingEnd="13.0dp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

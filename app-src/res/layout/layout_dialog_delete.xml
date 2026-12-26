@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingTop="@dimen/dialog_delete_padding" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="@dimen/dialog_delete_padding"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/dialog_delete_text" android:textColor="@color/textColorPrimaryDark" android:id="@id/dialog_delete_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dialog_delete_screenshot_text" android:layout_marginEnd="@dimen/dialog_delete_padding" />
+    <RelativeLayout android:paddingTop="8.0dp" android:layout_width="wrap_content" android:layout_height="52.0dp" android:layout_marginTop="22.0dp" android:layout_below="@id/dialog_delete_text" android:layout_marginEnd="8.0dp" android:layout_alignParentEnd="true">
+        <TextView android:textSize="@dimen/dialog_delete_button" android:textColor="@color/colorPrimary" android:gravity="center" android:id="@id/dialog_cancel" android:padding="@dimen/dialog_delete_button_padding" android:layout_width="wrap_content" android:layout_height="36.0dp" android:minWidth="64.0dp" android:text="@string/dialog_cancel" android:textAllCaps="true" />
+        <TextView android:textSize="@dimen/dialog_delete_button" android:textColor="@color/colorPrimary" android:gravity="center" android:id="@id/dialog_delete" android:padding="@dimen/dialog_delete_button_padding" android:layout_width="wrap_content" android:layout_height="36.0dp" android:minWidth="64.0dp" android:text="@string/delete" android:textAllCaps="true" android:layout_marginStart="@dimen/dialog_delete_button_margin_left" android:layout_toEndOf="@id/dialog_cancel" />
+    </RelativeLayout>
+</RelativeLayout>

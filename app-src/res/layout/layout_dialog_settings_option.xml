@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="@dimen/dialog_settings_option_padding" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="@dimen/dialog_settings_option_padding" android:paddingEnd="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dialog_settings_option_title_margin_bottom">
+        <TextView android:textSize="@dimen/dialog_settings_option_title" android:textColor="#333" android:id="@id/option_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="视频码率" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/option_close" android:padding="@dimen/settings_dialog_close_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_settings_close" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RadioGroup android:id="@id/option_list" android:paddingTop="14.0dp" android:paddingBottom="14.0dp" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/action_cut" android:title="@string/cut_video" />
+    <item android:id="@id/action_add_audio" android:title="@string/add_audio" />
+    <item android:id="@id/action_compress" android:title="@string/compress_video" />
+    <item android:id="@id/action_to_gif" android:title="@string/video_to_gif" />
+    <item android:id="@id/action_rotate" android:title="@string/rotate_video" />
+    <item android:id="@id/action_corp" android:title="@string/crop_video" />
+    <item android:id="@id/action_speed" android:title="@string/change_speed" />
+    <item android:id="@id/action_remove_watermark" android:title="@string/remove_watermark" />
+    <item android:id="@id/action_voice_acting" android:title="@string/voice_acting" />
+    <item android:id="@id/action_voice_change" android:title="@string/voice_change" />
+    <item android:id="@id/action_details" android:title="@string/file_details" />
+</menu>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:background="@drawable/shape_watermark_border" android:padding="1.0dp" android:layout_width="40.0dp" android:layout_height="32.0dp" android:scaleType="centerCrop" android:layout_marginStart="6.0dp" android:layout_marginEnd="6.0dp" />
+</RelativeLayout>

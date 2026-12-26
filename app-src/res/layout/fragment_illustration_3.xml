@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.motion.widget.MotionLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layoutDirection="ltr" app:layoutDescription="@xml/fragment_illustration_3_scene"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/illustration_notification_background" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_welcome_illustration_notification_background" />
+    <include android:id="@id/illustration_notification" android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/layout_core_big_notification" />
+</androidx.constraintlayout.motion.widget.MotionLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_tool_bar" />
+    <LinearLayout android:orientation="vertical" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/server_list" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <TextView android:textSize="18.0sp" android:textColor="#999" android:layout_gravity="center" android:id="@id/server_empty" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/live_server_management_empty" />
+        </FrameLayout>
+        <Button android:textColor="@color/white" android:id="@id/add" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/add" android:backgroundTint="@color/colorPrimary" />
+    </LinearLayout>
+</LinearLayout>

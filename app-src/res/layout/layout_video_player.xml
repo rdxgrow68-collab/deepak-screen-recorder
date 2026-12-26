@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <VideoView android:layout_gravity="center" android:id="@id/video_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <ImageView android:layout_gravity="center" android:id="@id/video_controller" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_preview_play" />
+    <RelativeLayout android:layout_gravity="bottom" android:id="@id/progress_container" android:background="@color/preview_bottom_bg" android:paddingTop="@dimen/preview_bottom_padding" android:paddingBottom="@dimen/preview_bottom_padding" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingEnd="@dimen/preview_bottom_padding">
+        <SeekBar android:id="@id/seek_bar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_toStartOf="@id/progress_text" style="@style/AppTheme.SeekBar" />
+        <TextView android:textSize="@dimen/preview_progress_text" android:textColor="@color/white" android:id="@id/progress_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00 / 00:00" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</FrameLayout>

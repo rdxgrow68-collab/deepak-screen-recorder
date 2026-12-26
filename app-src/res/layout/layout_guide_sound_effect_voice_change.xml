@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="22.0sp" android:textColor="@color/white" android:id="@id/guide_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="-20.0dp" android:text="@string/tap_to_select_voice_change_type" android:layout_above="@id/guide_arrow" android:layout_marginStart="8.0dp" android:layout_toEndOf="@id/guide_arrow" />
+    <ImageView android:id="@id/guide_arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_guide_arrow_end_down" android:layout_alignParentBottom="true" />
+</RelativeLayout>

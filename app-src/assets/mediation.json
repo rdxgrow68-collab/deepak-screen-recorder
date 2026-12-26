@@ -1,0 +1,468 @@
+[
+  {
+    "id": 57,
+    "name": "android-超级录屏-启动页",
+    "position_code": "sr_splash",
+    "ads": [
+      {
+        "platform": 104,
+        "type": "interstitial",
+        "params": {
+          "app_id": "ca-app-pub-5418531632506073~4357914893",
+          "unit_id": "ca-app-pub-5418531632506073/6387049027"
+        }
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "name": "android-超级录屏-视频列表1",
+    "position_code": "sr_video_list_1",
+    "ads": [
+      {
+        "platform": 104,
+        "type": "feed",
+        "params": {
+          "app_id": "ca-app-pub-5418531632506073~4357914893",
+          "unit_id": "ca-app-pub-5418531632506073/4522283847"
+        }
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "name": "android-超级录屏-视频列表2",
+    "position_code": "sr_video_list_2",
+    "ads": [
+      {
+        "platform": 104,
+        "type": "feed",
+        "params": {
+          "app_id": "ca-app-pub-5418531632506073~4357914893",
+          "unit_id": "ca-app-pub-5418531632506073/9398032540"
+        }
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "name": "android-超级录屏-图片列表",
+    "position_code": "sr_image_list",
+    "ads": [
+      {
+        "platform": 104,
+        "type": "feed",
+        "params": {
+          "app_id": "ca-app-pub-5418531632506073~4357914893",
+          "unit_id": "ca-app-pub-5418531632506073/4744471668"
+        }
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "name": "android-超级录屏-录屏结束",
+    "position_code": "sr_record_complete",
+    "ads": [
+      {
+        "platform": 104,
+        "type": "feed",
+        "params": {
+          "app_id": "ca-app-pub-5418531632506073~4357914893",
+          "unit_id": "ca-app-pub-5418531632506073/6004637231"
+        }
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "name": "android-超级录屏-截屏结束",
+    "position_code": "sr_shot_complete",
+    "ads": [
+      {
+        "platform": 104,
+        "type": "feed",
+        "params": {
+          "app_id": "ca-app-pub-5418531632506073~4357914893",
+          "unit_id": "ca-app-pub-5418531632506073/6169233971"
+        }
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "name": "android-超级录屏-播放结束",
+    "position_code": "sr_playback_end",
+    "ads": [
+      {
+        "platform": 104,
+        "type": "interstitial",
+        "params": {
+          "app_id": "ca-app-pub-5418531632506073~4357914893",
+          "unit_id": "ca-app-pub-5418531632506073/7722134586"
+        }
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "name": "android-超级录屏-分享",
+    "position_code": "sr_share",
+    "ads": [
+      {
+        "platform": 104,
+        "type": "interstitial",
+        "params": {
+          "app_id": "ca-app-pub-5418531632506073~4357914893",
+          "unit_id": "ca-app-pub-5418531632506073/7722134586"
+        }
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "name": "android-超级录屏-设置1",
+    "position_code": "sr_setting_1",
+    "ads": [
+      {
+        "platform": 104,
+        "type": "feed",
+        "params": {
+          "app_id": "ca-app-pub-5418531632506073~4357914893",
+          "unit_id": "ca-app-pub-5418531632506073/1793028786"
+        }
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "name": "android-超级录屏-图片编辑选择",
+    "position_code": "sr_image_edit_select",
+    "ads": [
+      {
+        "platform": 104,
+        "type": "feed",
+        "params": {
+          "app_id": "ca-app-pub-5418531632506073~4357914893",
+          "unit_id": "ca-app-pub-5418531632506073/5701495966"
+        }
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "name": "android-超级录屏-图片拼接选择",
+    "position_code": "sr_img_concat_select",
+    "ads": [
+      {
+        "platform": 104,
+        "type": "feed",
+        "params": {
+          "app_id": "ca-app-pub-5418531632506073~4357914893",
+          "unit_id": "ca-app-pub-5418531632506073/5701495966"
+        }
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "name": "android-超级录屏-视频编辑选择",
+    "position_code": "sr_v_edit_select",
+    "ads": [
+      {
+        "platform": 104,
+        "type": "feed",
+        "params": {
+          "app_id": "ca-app-pub-5418531632506073~4357914893",
+          "unit_id": "ca-app-pub-5418531632506073/5701495966"
+        }
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "name": "android-超级录屏-视频剪切选择",
+    "position_code": "sr_v_clip_select",
+    "ads": [
+      {
+        "platform": 104,
+        "type": "feed",
+        "params": {
+          "app_id": "ca-app-pub-5418531632506073~4357914893",
+          "unit_id": "ca-app-pub-5418531632506073/5701495966"
+        }
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "name": "android-超级录屏-视频添加音乐选择",
+    "position_code": "sr_v_add_a_select",
+    "ads": [
+      {
+        "platform": 104,
+        "type": "feed",
+        "params": {
+          "app_id": "ca-app-pub-5418531632506073~4357914893",
+          "unit_id": "ca-app-pub-5418531632506073/5701495966"
+        }
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "name": "android-超级录屏-视频拼接选择",
+    "position_code": "sr_v_concat_select",
+    "ads": [
+      {
+        "platform": 104,
+        "type": "feed",
+        "params": {
+          "app_id": "ca-app-pub-5418531632506073~4357914893",
+          "unit_id": "ca-app-pub-5418531632506073/5701495966"
+        }
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "name": "android-超级录屏-视频压缩选择",
+    "position_code": "sr_v_compress_select",
+    "ads": [
+      {
+        "platform": 104,
+        "type": "feed",
+        "params": {
+          "app_id": "ca-app-pub-5418531632506073~4357914893",
+          "unit_id": "ca-app-pub-5418531632506073/5701495966"
+        }
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "name": "android-超级录屏-视频转GIF选择",
+    "position_code": "sr_v_to_gif_select",
+    "ads": [
+      {
+        "platform": 104,
+        "type": "feed",
+        "params": {
+          "app_id": "ca-app-pub-5418531632506073~4357914893",
+          "unit_id": "ca-app-pub-5418531632506073/5701495966"
+        }
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "name": "android-超级录屏-视频旋转选择",
+    "position_code": "sr_v_rotate_select",
+    "ads": [
+      {
+        "platform": 104,
+        "type": "feed",
+        "params": {
+          "app_id": "ca-app-pub-5418531632506073~4357914893",
+          "unit_id": "ca-app-pub-5418531632506073/5701495966"
+        }
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "name": "android-超级录屏-视频裁剪选择",
+    "position_code": "sr_v_crop_select",
+    "ads": [
+      {
+        "platform": 104,
+        "type": "feed",
+        "params": {
+          "app_id": "ca-app-pub-5418531632506073~4357914893",
+          "unit_id": "ca-app-pub-5418531632506073/5701495966"
+        }
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "name": "android-超级录屏-视频变速选择",
+    "position_code": "sr_v_ch_speed_select",
+    "ads": [
+      {
+        "platform": 104,
+        "type": "feed",
+        "params": {
+          "app_id": "ca-app-pub-5418531632506073~4357914893",
+          "unit_id": "ca-app-pub-5418531632506073/5701495966"
+        }
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "name": "android-超级录屏-配音",
+    "position_code": "sr_voice_acting",
+    "ads": [
+      {
+        "platform": 104,
+        "type": "reward_video",
+        "params": {
+          "app_id": "ca-app-pub-5418531632506073~4357914893",
+          "unit_id": "ca-app-pub-5418531632506073/2503475221"
+        }
+      }
+    ]
+  },
+  {
+    "id": 103,
+    "name": "android-超级录屏-变音",
+    "position_code": "sr_voice_change",
+    "ads": [
+      {
+        "platform": 104,
+        "type": "reward_video",
+        "params": {
+          "app_id": "ca-app-pub-5418531632506073~4357914893",
+          "unit_id": "ca-app-pub-5418531632506073/2503475221"
+        }
+      }
+    ]
+  },
+  {
+    "id": 104,
+    "name": "android-超级录屏-实时变音",
+    "position_code": "sr_rt_voice_change",
+    "ads": [
+      {
+        "platform": 104,
+        "type": "reward_video",
+        "params": {
+          "app_id": "ca-app-pub-5418531632506073~4357914893",
+          "unit_id": "ca-app-pub-5418531632506073/2503475221"
+        }
+      }
+    ]
+  },
+  {
+    "id": 105,
+    "name": "android-超级录屏-定时录制",
+    "position_code": "sr_timed_rec",
+    "ads": [
+      {
+        "platform": 104,
+        "type": "reward_video",
+        "params": {
+          "app_id": "ca-app-pub-5418531632506073~4357914893",
+          "unit_id": "ca-app-pub-5418531632506073/2503475221"
+        }
+      }
+    ]
+  },
+  {
+    "id": 106,
+    "name": "android-超级录屏-直播",
+    "position_code": "sr_live_stream",
+    "ads": [
+      {
+        "platform": 104,
+        "type": "reward_video",
+        "params": {
+          "app_id": "ca-app-pub-5418531632506073~4357914893",
+          "unit_id": "ca-app-pub-5418531632506073/2503475221"
+        }
+      }
+    ]
+  },
+  {
+    "id": 107,
+    "name": "android-超级录屏-个性化水印",
+    "position_code": "sr_personal_wm",
+    "ads": [
+      {
+        "platform": 104,
+        "type": "reward_video",
+        "params": {
+          "app_id": "ca-app-pub-5418531632506073~4357914893",
+          "unit_id": "ca-app-pub-5418531632506073/3813070587"
+        }
+      }
+    ]
+  },
+  {
+    "id": 108,
+    "name": "android-超级录屏-本地视频",
+    "position_code": "sr_v_local",
+    "ads": [
+      {
+        "platform": 104,
+        "type": "feed",
+        "params": {
+          "app_id": "ca-app-pub-5418531632506073~4357914893",
+          "unit_id": "ca-app-pub-5418531632506073/5701495966"
+        }
+      }
+    ]
+  },
+  {
+    "id": 122,
+    "name": "android-超级录屏-常见问题",
+    "position_code": "sr_saq",
+    "ads": [
+      {
+        "platform": 104,
+        "type": "interstitial",
+        "params": {
+          "app_id": "ca-app-pub-5418531632506073~4357914893",
+          "unit_id": "ca-app-pub-5418531632506073/2994296013"
+        }
+      }
+    ]
+  },
+  {
+    "id": 123,
+    "name": "android-超级录屏-放弃编辑",
+    "position_code": "sr_give_up",
+    "ads": [
+      {
+        "platform": 104,
+        "type": "interstitial",
+        "params": {
+          "app_id": "ca-app-pub-5418531632506073~4357914893",
+          "unit_id": "ca-app-pub-5418531632506073/2994296013"
+        }
+      }
+    ]
+  },
+  {
+    "id": 123,
+    "name": "android-超级录屏-播放补充",
+    "position_code": "sr_backend_more",
+    "ads": [
+      {
+        "platform": 104,
+        "type": "interstitial",
+        "params": {
+          "app_id": "ca-app-pub-5418531632506073~4357914893",
+          "unit_id": "ca-app-pub-5418531632506073/2994296013",
+          "smart": true
+        }
+      }
+    ]
+  },
+  {
+    "id": 124,
+    "name": "android-超级录屏-首页轮播",
+    "position_code": "sr_home_banner",
+    "ads": [
+      {
+        "platform": 104,
+        "type": "banner",
+        "params": {
+          "app_id": "ca-app-pub-5418531632506073~4357914893",
+          "unit_id": "ca-app-pub-5418531632506073/4814306381"
+        }
+      }
+    ]
+  }
+]

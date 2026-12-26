@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/textColorPrimary" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.tianxingjian.screenshot.ui.view.CatchRecyclerView android:id="@id/preview_image" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <RelativeLayout android:id="@id/preview_top" android:background="@color/preview_top_bg" android:padding="@dimen/preview_top_padding" android:layout_width="match_parent" android:layout_height="56.0dp">
+        <ImageView android:id="@id/preview_back" android:padding="@dimen/preview_icon_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_preview_back" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/preview_detail" android:padding="@dimen/preview_icon_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_preview_detail" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+        <ImageView android:id="@id/preview_delete" android:padding="@dimen/preview_icon_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_preview_delete" android:layout_centerVertical="true" android:layout_marginEnd="8.0dp" android:layout_toStartOf="@id/preview_detail" />
+        <ImageView android:id="@id/preview_share" android:padding="@dimen/preview_icon_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_preview_share" android:layout_centerVertical="true" android:layout_marginEnd="8.0dp" android:layout_toStartOf="@id/preview_delete" />
+        <ImageView android:id="@id/preview_edit" android:padding="@dimen/preview_icon_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_preview_edit" android:layout_centerVertical="true" android:layout_marginEnd="8.0dp" android:layout_toStartOf="@id/preview_share" />
+    </RelativeLayout>
+</FrameLayout>

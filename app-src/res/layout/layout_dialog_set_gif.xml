@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/ic_close" android:padding="16.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:src="@drawable/ic_settings_close" android:layout_alignParentEnd="true" />
+    <TextView android:textSize="16.0sp" android:textColor="#333" android:id="@id/tv_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:text="@string/gif_setting" android:layout_marginStart="24.0dp" android:layout_marginEnd="40.0dp" />
+    <LinearLayout android:orientation="vertical" android:id="@id/llContent" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/tv_title" android:layout_marginStart="24.0dp" android:layout_marginEnd="24.0dp">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="72.0dp">
+            <TextView android:textSize="12.0sp" android:textColor="#404040" android:layout_width="42.0dp" android:layout_height="wrap_content" android:layout_marginTop="22.0dp" android:text="@string/resolution" />
+            <com.tianxingjian.screenshot.ui.view.TextSeekBar android:id="@id/resolutionSeekBar" android:layout_width="match_parent" android:layout_height="72.0dp" android:layout_marginTop="25.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="72.0dp">
+            <TextView android:textSize="12.0sp" android:textColor="#404040" android:layout_width="42.0dp" android:layout_height="wrap_content" android:layout_marginTop="22.0dp" android:text="@string/gif_fps" />
+            <com.tianxingjian.screenshot.ui.view.TextSeekBar android:id="@id/fpsSeekBar" android:layout_width="match_parent" android:layout_height="72.0dp" android:layout_marginTop="25.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="72.0dp">
+            <TextView android:textSize="12.0sp" android:textColor="#404040" android:layout_width="42.0dp" android:layout_height="wrap_content" android:layout_marginTop="22.0dp" android:text="@string/multiple" />
+            <com.tianxingjian.screenshot.ui.view.TextSeekBar android:id="@id/multipleSeekBar" android:layout_width="match_parent" android:layout_height="72.0dp" android:layout_marginTop="25.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+    <RelativeLayout android:paddingTop="8.0dp" android:layout_width="wrap_content" android:layout_height="52.0dp" android:layout_below="@id/llContent" android:layout_marginEnd="8.0dp" android:layout_alignParentEnd="true">
+        <TextView android:textSize="@dimen/dialog_delete_button" android:textColor="@color/colorPrimary" android:gravity="center" android:id="@id/dialog_cancel" android:padding="@dimen/dialog_delete_button_padding" android:layout_width="wrap_content" android:layout_height="36.0dp" android:minWidth="64.0dp" android:text="@string/dialog_cancel" android:textAllCaps="true" />
+        <TextView android:textSize="@dimen/dialog_delete_button" android:textColor="@color/colorPrimary" android:gravity="center" android:id="@id/dialog_delete" android:padding="@dimen/dialog_delete_button_padding" android:layout_width="wrap_content" android:layout_height="36.0dp" android:minWidth="64.0dp" android:text="@string/delete" android:textAllCaps="true" android:layout_marginStart="@dimen/dialog_delete_button_margin_left" android:layout_toEndOf="@id/dialog_cancel" />
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:paddingStart="6.0dp" android:paddingEnd="19.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="end|top" android:id="@id/shape_id" android:top="11.0dp">
+        <rotate android:fromDegrees="45.0" android:toDegrees="45.0" android:pivotX="0.0%" android:pivotY="0.0%">
+            <shape android:shape="rectangle">
+                <size android:height="12.0dp" android:width="12.0dp" />
+                <solid android:color="@color/colorInBoxBg" />
+            </shape>
+        </rotate>
+    </item>
+    <item android:right="11.0dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="3.0dp" />
+            <solid android:color="@color/colorInBoxBg" />
+        </shape>
+    </item>
+</layer-list>

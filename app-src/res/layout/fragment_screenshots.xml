@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/home_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_gravity="center|bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="100.0dp" layout="@layout/layout_home_empty" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/home_content" android:background="@color/transparent" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:cacheColorHint="@color/transparent" android:paddingStart="2.0dp" android:paddingEnd="2.0dp" />
+    <include layout="@layout/layout_no_permission" />
+    <include android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/layout_home_loading" />
+</FrameLayout>

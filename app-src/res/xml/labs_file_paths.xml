@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="labs_file_path" path="." />
+    <cache-path name="labs_cache_path" path="." />
+    <external-path name="labs_external_path" path="." />
+    <external-files-path name="labs_external_files_path" path="." />
+    <external-cache-path name="labs_external_cache_path" path="." />
+    <external-media-path name="labs_external_media_path" path="." />
+</paths>

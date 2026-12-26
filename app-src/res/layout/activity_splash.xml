@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/ad_container_gp" android:background="@android:color/white" android:paddingTop="32.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <Button android:textColor="@color/white" android:layout_gravity="end" android:id="@id/skip_ad" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:text="@string/skip_ad" android:textAllCaps="false" android:layout_marginEnd="10.0dp" android:backgroundTint="#202022" />
+    </LinearLayout>
+    <RelativeLayout android:layout_gravity="center" android:id="@id/splash_holder" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/logo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_splash_logo" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/slogan" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:src="@drawable/ic_slogan" android:layout_below="@id/logo" android:layout_centerHorizontal="true" />
+        <com.tianxingjian.screenshot.ui.view.AnimLoadingView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="32.0dp" android:layout_below="@id/slogan" android:layout_centerHorizontal="true" app:item_color="@color/colorPrimary" />
+    </RelativeLayout>
+    <FrameLayout android:id="@id/ad_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+</FrameLayout>

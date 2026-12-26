@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/windowBackground" android:paddingLeft="@dimen/core_notify_padding_left" android:paddingRight="@dimen/core_notify_padding_right" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/notify_bottom_play" android:paddingTop="@dimen/core_notify_actions_padding_top" android:paddingBottom="@dimen/core_notify_actions_padding_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_notify_play" android:layout_weight="1.0" />
+    <ImageView android:id="@id/notify_bottom_share" android:paddingTop="@dimen/core_notify_actions_padding_top" android:paddingBottom="@dimen/core_notify_actions_padding_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_notify_share" android:layout_weight="1.0" />
+    <ImageView android:id="@id/notify_bottom_del" android:paddingTop="@dimen/core_notify_actions_padding_top" android:paddingBottom="@dimen/core_notify_actions_padding_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_notify_del" android:layout_weight="1.0" />
+    <ImageView android:id="@id/notify_bottom_edit" android:paddingTop="@dimen/core_notify_actions_padding_top" android:paddingBottom="@dimen/core_notify_actions_padding_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_notify_edit" android:layout_weight="1.0" />
+</LinearLayout>

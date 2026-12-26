@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RadioButton android:textSize="15.0sp" android:textColor="@color/radio_text" android:background="@drawable/border_radio_btn" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:button="@null" android:text="@string/feedback_history" android:paddingStart="12.0dp" android:paddingEnd="12.0dp" android:layout_marginEnd="18.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

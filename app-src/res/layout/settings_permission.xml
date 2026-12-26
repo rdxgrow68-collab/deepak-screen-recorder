@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="match_parent" app:cardBackgroundColor="#e3f7ff" app:cardCornerRadius="16.0dp" app:cardElevation="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:paddingTop="16.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/icon" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_settings_permission_float_window" android:layout_marginStart="24.0dp" />
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="8.0dp" android:layout_marginEnd="8.0dp">
+            <TextView android:textSize="14.0sp" android:textColor="#000" android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/settings_protect_title" />
+            <TextView android:textSize="12.0sp" android:textColor="#999" android:id="@id/description" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/settings_protect_summary" />
+        </LinearLayout>
+        <TextView android:textSize="12.0sp" android:textColor="#fff" android:layout_gravity="center_vertical" android:id="@id/allow" android:background="@drawable/ic_settings_permission_background" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/allow" android:layout_marginEnd="24.0dp" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:padding="32.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/ic_rate_state" android:layout_width="130.0dp" android:layout_height="130.0dp" android:src="@drawable/rate_icon_noset" />
+    <TextView android:textSize="16.0sp" android:textColor="#fff" android:layout_gravity="center_horizontal" android:id="@id/rate_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/dialog_rate_text" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layoutDirection="ltr">
+        <com.dotacamp.ratelib.view.XRatingBar android:id="@id/rating_bar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:layout_centerHorizontal="true" />
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/rate_icon_full" android:layout_alignEnd="@id/rating_bar" />
+    </RelativeLayout>
+    <Button android:textColor="#fff" android:gravity="center" android:id="@id/btn_feedback" android:background="@drawable/selector_rate_feedback_btn" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:minHeight="50.0dp" android:text="@string/feedback" />
+</LinearLayout>

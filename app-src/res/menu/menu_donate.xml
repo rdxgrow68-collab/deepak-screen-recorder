@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/donate_retrieve" android:title="@string/donate_retrieve" app:showAsAction="always" />
+    <item android:id="@id/donate_management" android:title="@string/donate_management" app:showAsAction="always" />
+</menu>

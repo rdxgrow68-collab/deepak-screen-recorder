@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="60.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/ic_play" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/ic_video_start" android:scaleType="center" android:layout_marginStart="12.0dp" />
+    <com.tianxingjian.screenshot.ui.view.music.MultipleSeekbar android:id="@id/seekBar" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_centerVertical="true" android:layout_marginEnd="12.0dp" android:layout_toEndOf="@id/ic_play" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/white" android:id="@id/tv_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="00:00" android:layout_marginEnd="18.0dp" android:layout_alignParentEnd="true" />
+</RelativeLayout>

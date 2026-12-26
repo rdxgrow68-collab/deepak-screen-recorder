@@ -1,0 +1,71 @@
+.class final Lcom/qiniu/pili/droid/shortvideo/a/a/b$1;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Ljava/util/Comparator;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/qiniu/pili/droid/shortvideo/a/a/b;->a(Ljava/util/List;)Ljava/util/List;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Ljava/util/Comparator<",
+        "Landroid/hardware/Camera$Size;",
+        ">;"
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Landroid/hardware/Camera$Size;Landroid/hardware/Camera$Size;)I
+    .locals 1
+
+    iget v0, p1, Landroid/hardware/Camera$Size;->width:I
+
+    iget p1, p1, Landroid/hardware/Camera$Size;->height:I
+
+    mul-int v0, v0, p1
+
+    iget p1, p2, Landroid/hardware/Camera$Size;->width:I
+
+    iget p2, p2, Landroid/hardware/Camera$Size;->height:I
+
+    mul-int p1, p1, p2
+
+    sub-int/2addr v0, p1
+
+    return v0
+.end method
+
+.method public synthetic compare(Ljava/lang/Object;Ljava/lang/Object;)I
+    .locals 0
+
+    check-cast p1, Landroid/hardware/Camera$Size;
+
+    check-cast p2, Landroid/hardware/Camera$Size;
+
+    invoke-virtual {p0, p1, p2}, Lcom/qiniu/pili/droid/shortvideo/a/a/b$1;->a(Landroid/hardware/Camera$Size;Landroid/hardware/Camera$Size;)I
+
+    move-result p1
+
+    return p1
+.end method

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_tool_bar" />
+    <View android:background="@drawable/shape_ele_top_4dp" android:layout_width="match_parent" android:layout_height="6.0dp" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:background="#fff" android:paddingTop="8.0dp" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/more_ae_functional" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="end" android:id="@id/ad_badge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_ad_badge_gray" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/colorPrimary" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="8.0dp" android:text="@string/more_ae_functional" android:layout_marginStart="24.0dp" android:layout_marginEnd="24.0dp" />
+    </FrameLayout>
+</LinearLayout>

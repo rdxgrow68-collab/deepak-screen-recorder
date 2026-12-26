@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="2.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <WebView android:id="@id/webview" android:layout_width="match_parent" android:layout_height="360.0dp" />
+    <TextView android:textSize="@dimen/dialog_delete_button" android:textColor="@color/white" android:gravity="center" android:id="@id/dialog_delete" android:background="@drawable/btn_bg" android:layout_width="match_parent" android:layout_height="36.0dp" android:layout_marginTop="12.0dp" android:text="@string/read_and_agreed" android:textAllCaps="true" android:layout_marginStart="30.0dp" android:layout_marginEnd="30.0dp" />
+</LinearLayout>

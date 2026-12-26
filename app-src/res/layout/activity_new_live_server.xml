@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_tool_bar" />
+    <FrameLayout android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="15.0sp" android:textColor="#cc000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/set_push_url" android:layout_centerInParent="true" />
+                <ImageView android:id="@id/ic_how" android:padding="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_settings_common_problems" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+            <TextView android:textSize="15.0sp" android:textColor="#666" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/push_host" />
+            <com.tianxingjian.screenshot.ui.view.CloseableEditText android:theme="@style/AppTheme.EditText" android:textSize="14.0sp" android:textColor="#cc000000" android:id="@id/live_server_url" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:hint="@string/push_host_hint" android:drawableEnd="@drawable/ic_edit_clear" />
+            <TextView android:textSize="15.0sp" android:textColor="#666" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/push_param" />
+            <com.tianxingjian.screenshot.ui.view.CloseableEditText android:theme="@style/AppTheme.EditText" android:textSize="14.0sp" android:textColor="#cc000000" android:id="@id/live_server_secret_code" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:drawableEnd="@drawable/ic_edit_clear" />
+            <TextView android:textSize="15.0sp" android:textColor="#666" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/name" />
+            <EditText android:theme="@style/AppTheme.EditText" android:textSize="14.0sp" android:textColor="#cc000000" android:id="@id/live_server_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:singleLine="true" android:imeOptions="actionDone" />
+        </LinearLayout>
+        <Button android:textSize="16.0sp" android:textColor="@color/white" android:layout_gravity="bottom" android:id="@id/save" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/save" android:backgroundTint="@color/colorPrimary" />
+    </FrameLayout>
+</LinearLayout>

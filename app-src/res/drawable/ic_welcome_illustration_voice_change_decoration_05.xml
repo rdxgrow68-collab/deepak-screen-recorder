@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="46.0dp" android:width="76.0dp" android:viewportWidth="76.0" android:viewportHeight="46.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="#fff" android:pathData="M3,3m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M3,13m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M3,23m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M3,33m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M3,43m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M13,3m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M13,13m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M13,23m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M13,33m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M13,43m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M23,3m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M23,13m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M23,23m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M23,33m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M23,43m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M33,3m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M33,13m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M33,23m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M33,33m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M33,43m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M43,3m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M43,13m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M43,23m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M43,33m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M43,43m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M53,3m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M53,13m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M53,23m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M53,33m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M53,43m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M63,3m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M63,13m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M63,23m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M63,33m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M63,43m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M73,3m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M73,13m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M73,23m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M73,33m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+    <path android:fillColor="#fff" android:pathData="M73,43m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" android:strokeAlpha="0.03" android:fillAlpha="0.03" />
+</vector>

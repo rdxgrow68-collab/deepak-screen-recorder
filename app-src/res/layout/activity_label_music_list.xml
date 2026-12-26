@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:orientation="vertical" android:background="#fff" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:background="@color/colorPrimary" android:layout_width="match_parent" android:layout_height="?actionBarSize" app:layout_scrollFlags="scroll|enterAlways" app:navigationContentDescription="back" app:navigationIcon="@drawable/ic_exit_action_mode" app:popupTheme="@style/ThemeOverlay.AppCompat.Light" app:theme="@style/ToolbarTheme" app:titleTextColor="@android:color/white" />
+        <com.google.android.material.tabs.TabLayout android:id="@id/music_tabs" android:layout_width="match_parent" android:layout_height="43.0dp" android:layoutDirection="ltr" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" app:tabIndicatorColor="@color/mainTextColor" app:tabIndicatorFullWidth="false" app:tabMode="fixed" app:tabSelectedTextColor="?android:textColorPrimary" app:tabTextAppearance="@android:style/TextAppearance.Widget.TabWidget" app:tabTextColor="?android:textColorSecondary" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <com.superlab.musiclib.view.FragmentViewPager android:id="@id/viewPager" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

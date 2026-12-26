@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="25.0dp" android:layout_height="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatImageView android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/ic_arrow_one" />
+    <androidx.appcompat.widget.AppCompatImageView android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/ic_arrow_two" android:layout_marginStart="8.0dp" />
+</FrameLayout>

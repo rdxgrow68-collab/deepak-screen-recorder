@@ -1,0 +1,113 @@
+.class public final Lcom/mbridge/msdk/splash/R$string;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/mbridge/msdk/splash/R;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "string"
+.end annotation
+
+
+# static fields
+.field public static final campaign_appName:I = 0x7f11008c
+
+.field public static final campaign_iconUrl:I = 0x7f11008d
+
+.field public static final campaign_imageUrl:I = 0x7f11008e
+
+.field public static final defaults:I = 0x7f1100e9
+
+.field public static final dyAction_getClick:I = 0x7f11014c
+
+.field public static final dyAction_getLogicClick:I = 0x7f11014d
+
+.field public static final dyAction_getLongClick:I = 0x7f11014e
+
+.field public static final dyAction_getMove:I = 0x7f11014f
+
+.field public static final dyAction_getWobble:I = 0x7f110150
+
+.field public static final dyEffect_getCountDown:I = 0x7f110151
+
+.field public static final dyEffect_getVisible:I = 0x7f110152
+
+.field public static final dyEffect_getVisibleParam:I = 0x7f110153
+
+.field public static final dyEffect_getWobble:I = 0x7f110154
+
+.field public static final dyStrategy_feedback:I = 0x7f110155
+
+.field public static final dyStrategy_getActivity:I = 0x7f110156
+
+.field public static final dyStrategy_getClose:I = 0x7f110157
+
+.field public static final dyStrategy_getDeeplink:I = 0x7f110158
+
+.field public static final dyStrategy_getDownload:I = 0x7f110159
+
+.field public static final dyStrategy_notice:I = 0x7f11015a
+
+.field public static final dyStrategy_permissionInfo:I = 0x7f11015b
+
+.field public static final dyStrategy_privateAddress:I = 0x7f11015c
+
+.field public static final mSplashData_setAdClickText:I = 0x7f11023b
+
+.field public static final mSplashData_setAppInfo:I = 0x7f11023c
+
+.field public static final mSplashData_setCountDownText:I = 0x7f11023d
+
+.field public static final mSplashData_setLogoImage:I = 0x7f11023e
+
+.field public static final mSplashData_setLogoText:I = 0x7f11023f
+
+.field public static final mSplashData_setNoticeImage:I = 0x7f110240
+
+.field public static final mbridge_cm_feedback_btn_text:I = 0x7f110257
+
+.field public static final mbridge_cm_feedback_dialog_close_close:I = 0x7f110258
+
+.field public static final mbridge_cm_feedback_dialog_close_submit:I = 0x7f110259
+
+.field public static final mbridge_cm_feedback_dialog_content_fraud:I = 0x7f11025a
+
+.field public static final mbridge_cm_feedback_dialog_content_misleading:I = 0x7f11025b
+
+.field public static final mbridge_cm_feedback_dialog_content_not_play:I = 0x7f11025c
+
+.field public static final mbridge_cm_feedback_dialog_content_other:I = 0x7f11025d
+
+.field public static final mbridge_cm_feedback_dialog_content_por_violence:I = 0x7f11025e
+
+.field public static final mbridge_cm_feedback_dialog_content_sound_problems:I = 0x7f11025f
+
+.field public static final mbridge_cm_feedback_dialog_privacy_des:I = 0x7f110260
+
+.field public static final mbridge_cm_feedback_dialog_submit_notice:I = 0x7f110261
+
+.field public static final mbridge_cm_feedback_dialog_title:I = 0x7f110262
+
+.field public static final mbridge_reward_heat_count_unit:I = 0x7f110268
+
+.field public static final mbridge_reward_viewed_text_str:I = 0x7f11026c
+
+.field public static final mbridge_splash_count_time_can_skip:I = 0x7f11026d
+
+.field public static final mbridge_splash_count_time_can_skip_not:I = 0x7f11026e
+
+.field public static final mbridge_splash_count_time_can_skip_s:I = 0x7f11026f
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

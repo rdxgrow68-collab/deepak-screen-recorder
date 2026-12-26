@@ -1,0 +1,36 @@
+.class public Ly1/m;
+.super Ljava/lang/Object;
+
+
+# instance fields
+.field public final a:Ljava/lang/String;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field public final b:Landroidx/work/d;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Landroidx/work/d;)V
+    .locals 0
+    .param p1    # Ljava/lang/String;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p2    # Landroidx/work/d;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ly1/m;->a:Ljava/lang/String;
+
+    iput-object p2, p0, Ly1/m;->b:Landroidx/work/d;
+
+    return-void
+.end method

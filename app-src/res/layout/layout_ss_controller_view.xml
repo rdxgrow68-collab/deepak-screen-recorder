@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:id="@id/videoPauseBtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="15.0dp" android:paddingEnd="15.0dp">
+        <ImageView android:id="@id/videoPauseImg" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <TextView android:textSize="12.0dp" android:textColor="#fff" android:gravity="center" android:id="@id/videoCurTime" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="00:00" />
+        <SeekBar android:id="@id/videoSeekBar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="7.5dp" style="@style/VideoSeekbar" />
+        <TextView android:textSize="12.0dp" android:textColor="#fff" android:gravity="center" android:id="@id/videoTotalTime" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="7.5dp" android:layout_marginRight="15.0dp" android:text="00:00" />
+    </LinearLayout>
+</merge>

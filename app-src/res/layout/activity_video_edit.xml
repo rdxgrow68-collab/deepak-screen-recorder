@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/windowBackground" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_tool_bar" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.superlab.ss.ui.view.EasyExoPlayerView android:id="@id/video_player" android:background="#333" android:layout_width="match_parent" android:layout_height="360.0dp" app:controller_layout_id="@layout/layout_player_ctrl" app:keep_content_on_player_reset="true" app:show_buffering="never" app:surface_type="texture_view" />
+            <androidx.legacy.widget.Space android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="8.0dp" android:layout_marginEnd="8.0dp">
+                <TextView android:textSize="16.0sp" android:textColor="@color/textColorPrimary" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/edit_prompt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableLeft="@drawable/ic_edit_arrow_down" android:drawablePadding="5.0dp" android:layout_marginStart="8.0dp" android:layout_marginEnd="8.0dp" />
+                <androidx.legacy.widget.Space android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="8.0dp" android:layout_marginEnd="8.0dp">
+                    <TextView android:textColor="@color/colorPrimary" android:id="@id/start_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_alignParentStart="true" />
+                    <TextView android:textColor="@color/colorPrimary" android:id="@id/cut_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" />
+                    <TextView android:textColor="@color/colorPrimary" android:id="@id/end_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_alignParentEnd="true" />
+                </RelativeLayout>
+                <com.tianxingjian.screenshot.ui.view.VideoEditSeekBar android:id="@id/video_edit_seek_bar" android:layout_width="match_parent" android:layout_height="33.0dp" android:layout_marginStart="8.0dp" android:layout_marginEnd="8.0dp" app:shadowColor="@color/textColorPrimary" app:trimBorderColor="@color/colorPrimary" app:trimBorderWidth="1.5dp" />
+                <androidx.legacy.widget.Space android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                <TextView android:textSize="16.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/edit_action" android:background="@drawable/btn_bg" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_marginBottom="8.0dp" android:text="@string/delete" />
+            </LinearLayout>
+        </LinearLayout>
+        <View android:background="@drawable/shape_ele_top_4dp" android:layout_width="match_parent" android:layout_height="6.0dp" />
+    </RelativeLayout>
+</LinearLayout>

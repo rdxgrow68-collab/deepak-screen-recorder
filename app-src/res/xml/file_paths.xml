@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <external-path name="ssr_rec" path="super_screenshot/screen_record" />
+    <external-path name="ssr_rec" path="super screenshot/screen record" />
+    <external-path name="ssr_shot" path="super_screenshot/screenshot" />
+    <external-path name="ssr_shot" path="super screenshot/screenshot" />
+    <external-path name="ssr" path="." />
+    <cache-path name="apk_updates" path="updates/" />
+</paths>

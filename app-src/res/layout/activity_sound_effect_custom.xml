@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/white" android:padding="20.0dp" android:layout_width="@dimen/dialog_delete_width" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="60.0dp">
+        <TextView android:textSize="12.0sp" android:textColor="#404040" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/name" />
+        <EditText android:textSize="12.0sp" android:id="@id/sound_effect_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/custom" android:maxLines="1" android:layout_marginStart="20.0dp" android:layout_marginEnd="15.0dp" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_marginTop="22.0dp">
+        <TextView android:textSize="12.0sp" android:textColor="#404040" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pitch" />
+        <com.tianxingjian.screenshot.ui.view.TextSeekBar android:id="@id/pitch_bar" android:layout_width="match_parent" android:layout_height="72.0dp" android:layout_marginStart="10.0dp" />
+    </LinearLayout>
+    <RelativeLayout android:layout_gravity="end" android:paddingTop="8.0dp" android:layout_width="wrap_content" android:layout_height="52.0dp" android:layout_marginEnd="8.0dp">
+        <TextView android:textSize="@dimen/dialog_delete_button" android:textColor="@color/colorPrimary" android:gravity="center" android:id="@id/dialog_cancel" android:padding="@dimen/dialog_delete_button_padding" android:layout_width="wrap_content" android:layout_height="36.0dp" android:minWidth="64.0dp" android:text="@string/dialog_cancel" android:textAllCaps="true" />
+        <TextView android:textSize="@dimen/dialog_delete_button" android:textColor="@color/colorPrimary" android:gravity="center" android:id="@id/dialog_confirm" android:padding="@dimen/dialog_delete_button_padding" android:layout_width="wrap_content" android:layout_height="36.0dp" android:minWidth="64.0dp" android:text="@string/dialog_confirm" android:textAllCaps="true" android:layout_marginStart="@dimen/dialog_delete_button_margin_left" android:layout_toEndOf="@id/dialog_cancel" />
+    </RelativeLayout>
+</LinearLayout>

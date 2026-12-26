@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_tool_bar" />
+    <com.superlab.ss.ui.view.EasyExoPlayerView android:id="@id/player_view" android:background="#333" android:layout_width="match_parent" android:layout_height="wrap_content" app:controller_layout_id="@layout/layout_player_ctrl" app:keep_content_on_player_reset="true" app:show_buffering="never" app:surface_type="texture_view" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+        <TextView android:textSize="13.0sp" android:textColor="#666" android:gravity="center_horizontal" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="100.0dp" android:text="@string/music_pitch" />
+        <com.google.android.material.slider.Slider android:id="@id/voice_change_param_pitch" android:layout_width="match_parent" android:layout_height="wrap_content" android:valueFrom="0" android:valueTo="100" android:layout_marginStart="3.0dp" android:layout_marginEnd="3.0dp" app:labelBehavior="gone" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+        <TextView android:textSize="13.0sp" android:textColor="#666" android:gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:minWidth="100.0dp" android:text="@string/voice_change_recommended" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/voice_change_recommended" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="3.0dp" android:layout_marginEnd="3.0dp" />
+    </LinearLayout>
+</LinearLayout>

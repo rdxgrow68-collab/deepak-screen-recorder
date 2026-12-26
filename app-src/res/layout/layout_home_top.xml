@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/home_top" android:background="@color/home_top_bg" android:paddingLeft="@dimen/home_top_padding_left" android:paddingTop="@dimen/home_top_padding_top" android:paddingRight="@dimen/home_top_padding_right" android:paddingBottom="@dimen/home_top_padding_bottom" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/home_top_text" android:textColor="@color/textColorPrimaryDark" android:gravity="center_vertical" android:id="@id/home_top_total" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</RelativeLayout>

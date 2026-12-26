@@ -1,0 +1,124 @@
+.class public Lcom/bytedance/adsdk/a/b/b/a/o;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lcom/bytedance/adsdk/a/b/b/a;
+
+
+# instance fields
+.field private a:Ljava/lang/Number;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;)V
+    .locals 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/16 v0, 0x2e
+
+    invoke-virtual {p1, v0}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v0
+
+    const/4 v1, -0x1
+
+    if-le v0, v1, :cond_0
+
+    invoke-static {p1}, Ljava/lang/Float;->valueOf(Ljava/lang/String;)Ljava/lang/Float;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/bytedance/adsdk/a/b/b/a/o;->a:Ljava/lang/Number;
+
+    invoke-virtual {v0}, Ljava/lang/Float;->floatValue()F
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/Float;->isInfinite(F)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    invoke-static {p1}, Ljava/lang/Double;->valueOf(Ljava/lang/String;)Ljava/lang/Double;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/bytedance/adsdk/a/b/b/a/o;->a:Ljava/lang/Number;
+
+    goto :goto_0
+
+    :cond_0
+    :try_start_0
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(Ljava/lang/String;)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/bytedance/adsdk/a/b/b/a/o;->a:Ljava/lang/Number;
+    :try_end_0
+    .catch Ljava/lang/NumberFormatException; {:try_start_0 .. :try_end_0} :catch_0
+
+    goto :goto_0
+
+    :catch_0
+    invoke-static {p1}, Ljava/lang/Long;->valueOf(Ljava/lang/String;)Ljava/lang/Long;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/bytedance/adsdk/a/b/b/a/o;->a:Ljava/lang/Number;
+
+    :cond_1
+    :goto_0
+    return-void
+.end method
+
+
+# virtual methods
+.method public a()Lcom/bytedance/adsdk/a/b/d/e;
+    .locals 1
+
+    sget-object v0, Lcom/bytedance/adsdk/a/b/d/f;->g:Lcom/bytedance/adsdk/a/b/d/f;
+
+    return-object v0
+.end method
+
+.method public a(Ljava/util/Map;)Ljava/lang/Object;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Lorg/json/JSONObject;",
+            ">;)",
+            "Ljava/lang/Object;"
+        }
+    .end annotation
+
+    iget-object p1, p0, Lcom/bytedance/adsdk/a/b/b/a/o;->a:Ljava/lang/Number;
+
+    return-object p1
+.end method
+
+.method public b()Ljava/lang/String;
+    .locals 1
+
+    iget-object v0, p0, Lcom/bytedance/adsdk/a/b/b/a/o;->a:Ljava/lang/Number;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 1
+
+    invoke-virtual {p0}, Lcom/bytedance/adsdk/a/b/b/a/o;->b()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

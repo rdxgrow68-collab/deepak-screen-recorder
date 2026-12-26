@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="limited_sale_lifetime_desc_top_offset">24.0dp</dimen>
+    <dimen name="limited_sale_lifetime_price_card_top_offset">120.0dp</dimen>
+    <dimen name="limited_sale_lifetime_price_height">100.5dp</dimen>
+    <dimen name="limited_sale_lifetime_price_now_text_size">28.5sp</dimen>
+    <dimen name="limited_sale_lifetime_price_original_text_size">13.5sp</dimen>
+    <dimen name="limited_sale_lifetime_price_time_text_size">19.5sp</dimen>
+    <dimen name="limited_sale_lifetime_price_width">168.1875dp</dimen>
+    <dimen name="limited_sale_offer_time_height">83.625dp</dimen>
+    <dimen name="limited_sale_offer_time_text_size">30.0sp</dimen>
+    <dimen name="limited_sale_offer_time_top_offset">32.0dp</dimen>
+    <dimen name="limited_sale_sub_price_card_top_offset">64.0dp</dimen>
+    <dimen name="limited_sale_sub_price_height">110.0dp</dimen>
+    <dimen name="limited_sale_sub_price_now_top_offset">16.0dp</dimen>
+    <dimen name="limited_sale_sub_price_original_top_offset">8.0dp</dimen>
+    <dimen name="limited_sale_sub_price_time_top_offset">16.0dp</dimen>
+    <dimen name="welcome_positive_min_height">48.0dp</dimen>
+    <dimen name="welcome_purchasing_feature_height">57.0dp</dimen>
+    <dimen name="welcome_purchasing_feature_width">57.0dp</dimen>
+    <dimen name="welcome_purchasing_plan_current_price">14.0sp</dimen>
+    <dimen name="welcome_purchasing_plan_discount">10.0sp</dimen>
+    <dimen name="welcome_purchasing_plan_margin">16.0dp</dimen>
+    <dimen name="welcome_purchasing_plan_min_height">56.0dp</dimen>
+    <dimen name="welcome_purchasing_plan_offset">10.0dp</dimen>
+    <dimen name="welcome_purchasing_plan_original_price">12.0sp</dimen>
+    <dimen name="welcome_purchasing_plan_padding">8.0dp</dimen>
+</resources>

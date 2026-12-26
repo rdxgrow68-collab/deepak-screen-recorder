@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/main_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_title_bar" />
+    <RelativeLayout android:background="#262626" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <android.opengl.GLSurfaceView android:id="@id/preview_surface_view" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerInParent="true" />
+        <com.tianxingjian.screenshot.ui.view.MosaicView android:id="@id/mosaic_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@android:color/transparent" android:layout_alignTop="@id/preview_surface_view" android:layout_alignBottom="@id/preview_surface_view" android:layout_alignStart="@id/preview_surface_view" android:layout_alignEnd="@id/preview_surface_view" />
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="bottom" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <ImageView android:id="@id/preview_ctrl" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_player_pause" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/white" android:id="@id/preview_current_time" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <SeekBar android:id="@id/preview_seekbar" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layoutDirection="ltr" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/white" android:id="@id/preview_total_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="48.0dp">
+            <TextView android:textColor="@color/textColorPrimaryDark" android:gravity="center_vertical" android:id="@id/action_cancel" android:padding="5.0dp" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/dialog_cancel" android:layout_marginStart="8.0dp" />
+            <TextView android:textSize="13.0sp" android:textColor="#666" android:gravity="center" android:id="@id/action_title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/edit_video" android:layout_weight="1.0" />
+            <TextView android:textColor="@color/textColorPrimaryDark" android:gravity="center_vertical" android:id="@id/action_done" android:padding="5.0dp" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/done" android:layout_marginEnd="8.0dp" />
+        </LinearLayout>
+        <View android:background="@color/dividing" android:layout_width="match_parent" android:layout_height="1.0dp" />
+        <LinearLayout android:gravity="center_vertical" android:id="@id/action_container" android:layout_width="match_parent" android:layout_height="100.0dp">
+            <TextView android:textSize="12.0sp" android:textColor="@color/selector_color" android:gravity="center" android:id="@id/action_crop" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/crop" android:drawableTop="@drawable/ic_edit_crop" android:drawablePadding="8.0dp" android:layout_weight="1.0" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/selector_color" android:gravity="center" android:id="@id/action_add_subtitle" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/subtitles" android:drawableTop="@drawable/ic_edit_textmark" android:drawablePadding="8.0dp" android:layout_weight="1.0" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/selector_color" android:gravity="center" android:id="@id/action_add_watermark" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/sticker" android:drawableTop="@drawable/ic_edit_watermark" android:drawablePadding="8.0dp" android:layout_weight="1.0" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/selector_color" android:gravity="center" android:id="@id/action_add_mosaic" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/mosaic" android:drawableTop="@drawable/ic_edit_mosaic" android:drawablePadding="8.0dp" android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/action_select_section_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="100.0dp">
+            <LinearLayout android:gravity="end" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="40.0dp">
+                <TextView android:textColor="@color/colorPrimary" android:gravity="center_vertical" android:id="@id/action_selected_start" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="00:00.0" android:fontFeatureSettings="tnum" />
+                <TextView android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="-" android:layout_marginStart="8.0dp" android:layout_marginEnd="8.0dp" />
+                <TextView android:textColor="@color/colorPrimary" android:gravity="center_vertical" android:id="@id/action_selected_end" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="00:00.0" android:layout_marginEnd="16.0dp" android:fontFeatureSettings="tnum" />
+                <TextView android:enabled="false" android:textColor="@color/sel_jump_cut_text" android:gravity="center" android:id="@id/action_selected_time" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/selected_time" android:layout_marginEnd="8.0dp" android:fontFeatureSettings="tnum" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="60.0dp">
+                <TextView android:textSize="12.0sp" android:textColor="#666" android:gravity="center_horizontal" android:layout_gravity="center_vertical" android:id="@id/action_player_ctrl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" android:drawableTop="@drawable/ic_player_pause" android:drawablePadding="6.0dp" android:layout_marginStart="12.0dp" android:layout_marginEnd="10.0dp" android:fontFeatureSettings="tnum" />
+                <com.tianxingjian.screenshot.ui.view.VideoEditSeekBar android:id="@id/action_select_section" android:layout_width="match_parent" android:layout_height="33.0dp" android:layout_marginTop="10.0dp" android:layout_marginStart="6.0dp" android:layout_marginEnd="38.0dp" app:shadowColor="@color/textColorPrimary" app:trimBorderColor="@color/colorPrimary" app:trimBorderWidth="1.5dp" />
+            </LinearLayout>
+        </LinearLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/action_add_subtitle_detail" android:visibility="gone" android:layout_width="match_parent" android:layout_height="100.0dp" android:paddingStart="14.0dp" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/action_add_watermark_detail" android:visibility="gone" android:layout_width="match_parent" android:layout_height="100.0dp" android:paddingStart="14.0dp" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/action_add_mosaic_detail_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="100.0dp" android:paddingStart="15.0dp" android:paddingEnd="15.0dp">
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp">
+                <ImageView android:id="@id/action_add_mosaic_eraser" android:background="@drawable/ripple_normal_bg" android:padding="5.0dp" android:layout_width="35.0dp" android:layout_height="35.0dp" android:src="@drawable/selector_mosaic_eraser" android:layout_centerVertical="true" android:layout_marginEnd="20.0dp" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/action_add_mosaic_detail" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_toEndOf="@id/action_add_mosaic_eraser" />
+            </RelativeLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:theme="@style/AppTheme" android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/settings_item_icon" android:layout_width="20.0dp" android:layout_height="20.0dp" />
+        <LinearLayout android:orientation="vertical" android:id="@id/settings_item" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/settings_item_center_margin_left" android:layout_marginEnd="@dimen/settings_item_center_margin_right">
+            <RelativeLayout android:id="@id/settings_item_top" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/settings_item_title" android:textColor="@color/settings_item_title" android:id="@id/settings_item_title" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <ImageView android:id="@id/settings_item_decoration" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="@dimen/settings_item_decoration_margin_left" android:layout_toEndOf="@id/settings_item_title" />
+            </RelativeLayout>
+            <TextView android:textSize="@dimen/settings_item_value" android:textColor="@color/colorPrimary" android:id="@id/settings_item_value_text" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" />
+            <TextView android:textSize="@dimen/settings_item_summary" android:textColor="@color/settings_item_summary" android:id="@id/settings_item_summary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/settings_item_summary_margin_top" android:lineSpacingExtra="4.0dp" />
+        </LinearLayout>
+        <FrameLayout android:layout_width="wrap_content" android:layout_height="match_parent">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/settings_item_arrow" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_arrow_forward" android:layout_marginEnd="6.0dp" />
+            <androidx.appcompat.widget.SwitchCompat android:layout_gravity="center_vertical" android:id="@id/settings_item_value_check" android:padding="0.0dp" android:focusable="false" android:focusableInTouchMode="false" android:visibility="gone" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" app:showText="false" />
+        </FrameLayout>
+    </LinearLayout>
+</merge>

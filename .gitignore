@@ -1,0 +1,7 @@
+dist/
+build_extras/
+*.jks
+*.keystore
+*.apk
+app-src/build/
+app-src/dist/

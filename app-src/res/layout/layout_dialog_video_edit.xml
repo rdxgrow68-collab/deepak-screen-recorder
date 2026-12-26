@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="280.0dp" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="12.0sp" android:textColor="#a0000000" android:id="@id/dialog_prompt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="23.0dp" />
+    <RelativeLayout android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_marginTop="23.0dp">
+        <ProgressBar android:layout_width="match_parent" android:layout_height="match_parent" android:maxWidth="38.0dp" android:maxHeight="38.0dp" android:minWidth="38.0dp" android:minHeight="38.0dp" android:indeterminateTint="@color/colorPrimary" android:indeterminateTintMode="src_atop" style="@style/Base.Widget.AppCompat.ProgressBar" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/colorPrimary" android:id="@id/tv_progress" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginTop="28.0dp">
+        <TextView android:textSize="14.0sp" android:textColor="@color/colorPrimary" android:gravity="center_vertical" android:id="@id/dialog_cancel" android:layout_width="wrap_content" android:layout_height="36.0dp" android:text="@string/dialog_cancel" android:layout_centerVertical="true" android:paddingStart="18.0dp" android:paddingEnd="18.0dp" android:layout_marginEnd="8.0dp" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</LinearLayout>

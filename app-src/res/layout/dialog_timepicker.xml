@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:padding="24.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="@dimen/dialog_width" android:layout_height="wrap_content">
+        <NumberPicker android:id="@id/np_minute" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=":" />
+        <NumberPicker android:id="@id/np_second" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="." />
+        <NumberPicker android:id="@id/np_dot_second" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <RelativeLayout android:layout_gravity="end" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/dialog_rename_button" android:gravity="center" android:id="@id/dialog_cancel" android:padding="@dimen/preview_bottom_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dialog_cancel" />
+        <TextView android:textSize="@dimen/dialog_rename_button" android:textColor="@color/colorPrimary" android:gravity="center" android:id="@id/dialog_confirm" android:padding="@dimen/preview_bottom_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dialog_rename_button_margin_left" android:text="@string/dialog_confirm" android:layout_toRightOf="@id/dialog_cancel" />
+    </RelativeLayout>
+</LinearLayout>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tianxingjian.screenshot.ui.view.SettingsItemView android:paddingTop="16.0dp" android:paddingBottom="16.0dp" android:layout_width="328.0dp" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:paddingStart="24.0dp" android:paddingEnd="24.0dp" app:icon="@drawable/ic_paint_shape" app:layout_constraintTop_toBottomOf="@id/tv0" app:title="@string/share" app:value_type="toggle"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

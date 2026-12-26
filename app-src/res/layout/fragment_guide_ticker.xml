@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/shape_guide_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:layoutDirection="ltr"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="20.0sp" android:textColor="#fff" android:gravity="center_horizontal" android:id="@id/tv0" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:text="@string/no_ticker_title" />
+    <TextView android:textSize="13.0sp" android:textColor="#fff" android:gravity="center_horizontal" android:id="@id/tv3" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/no_ticker_desc" android:layout_below="@id/tv0" />
+    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/iv_guide_ticker_bg" android:layout_below="@id/tv3" android:layout_centerHorizontal="true" />
+    <ImageView android:id="@id/imageView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="68.0dp" android:src="@drawable/iv_guide_ticker_content_en" android:layout_below="@id/tv3" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="25.0sp" android:textColor="#ff3c00" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/no_ticker_content" android:layout_below="@id/imageView" android:lineSpacingExtra="8.0dp" android:layout_alignStart="@id/imageView" />
+</RelativeLayout>

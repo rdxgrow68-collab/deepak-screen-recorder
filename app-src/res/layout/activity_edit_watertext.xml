@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#333" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rl_top" android:background="@color/colorPrimary" android:layout_width="match_parent" android:layout_height="44.0dp">
+        <TextView android:textSize="16.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/edit_subtitles" android:layout_centerInParent="true" />
+        <ImageView android:id="@id/ic_back" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/ic_preview_back" android:layout_marginStart="10.0dp" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/white" android:gravity="center_vertical" android:id="@id/tv_next" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/add" android:layout_marginEnd="8.0dp" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <View android:background="@drawable/shape_ele_top_4dp" android:layout_width="match_parent" android:layout_height="6.0dp" />
+        <RelativeLayout android:id="@id/v_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <include layout="@layout/layout_watertext_content" />
+        </RelativeLayout>
+    </RelativeLayout>
+</LinearLayout>

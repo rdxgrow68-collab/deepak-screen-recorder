@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18.0dp">
+        <TextView android:gravity="center" android:layout_width="80.0dp" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/fade_in" />
+        <com.tianxingjian.screenshot.ui.view.TextSeekBar android:id="@id/seekBar_fadeIn" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="6.0dp" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp">
+        <TextView android:gravity="center" android:layout_width="80.0dp" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/fade_out" />
+        <com.tianxingjian.screenshot.ui.view.TextSeekBar android:id="@id/seekBar_fadeOut" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="6.0dp" />
+    </LinearLayout>
+</LinearLayout>

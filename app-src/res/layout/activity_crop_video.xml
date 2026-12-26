@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/rl_top" android:background="@color/main_bg" android:layout_width="match_parent" android:layout_height="?actionBarSize">
+        <ImageView android:id="@id/ic_back" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/ic_preview_back" android:layout_marginStart="10.0dp" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/sel_jump_cut_text" android:gravity="center_vertical" android:id="@id/tv_next" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/save" android:paddingStart="12.0dp" android:paddingEnd="12.0dp" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <RelativeLayout android:background="#262626" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="7.0">
+        <com.superlab.ss.ui.view.EasyExoPlayerView android:id="@id/easy_player" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" app:controller_layout_id="@layout/layout_player_ctrl" app:keep_content_on_player_reset="true" app:show_buffering="never" app:surface_type="texture_view" app:use_controller="false" />
+        <com.superlab.ss.ui.view.CropView android:id="@id/cropView" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_alignTop="@id/easy_player" android:layout_alignBottom="@id/easy_player" android:layout_alignStart="@id/easy_player" android:layout_alignEnd="@id/easy_player" />
+        <TextView android:textColor="@color/white" android:gravity="center" android:id="@id/guide_crop" android:background="#60000000" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/drag_to_select_crop_area" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_crop_actions" android:background="#f7f7f7" android:layout_width="match_parent" android:layout_height="55.0dp" android:paddingStart="32.0dp" android:paddingEnd="32.0dp">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_no_rate" android:padding="2.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="22.0dp">
+            <ImageView android:id="@id/iv_no_rate" android:padding="3.5dp" android:layout_width="25.0dp" android:layout_height="25.0dp" android:src="@drawable/selector_edit_image_norate" />
+            <TextView android:textSize="9.0sp" android:textColor="@color/selector_edit_image_rate_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/no_rate" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_rate_1_1" android:padding="2.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="22.0dp">
+            <ImageView android:id="@id/iv_rate_1_1" android:padding="3.5dp" android:layout_width="25.0dp" android:layout_height="25.0dp" android:src="@drawable/selector_edit_image_rate" />
+            <TextView android:textSize="9.0sp" android:textColor="@color/selector_edit_image_rate_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1:1" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_rate_4_3" android:padding="2.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="22.0dp">
+            <ImageView android:id="@id/iv_rate_4_3" android:paddingLeft="1.5dp" android:paddingTop="4.0dp" android:paddingRight="1.5dp" android:paddingBottom="4.0dp" android:layout_width="25.0dp" android:layout_height="25.0dp" android:src="@drawable/selector_edit_image_rate" />
+            <TextView android:textSize="9.0sp" android:textColor="@color/selector_edit_image_rate_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="4:3" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_rate_16_9" android:padding="2.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageView android:id="@id/iv_rate_16_9" android:paddingLeft="0.5dp" android:paddingTop="6.0dp" android:paddingRight="0.5dp" android:paddingBottom="6.0dp" android:layout_width="25.0dp" android:layout_height="25.0dp" android:src="@drawable/selector_edit_image_rate" />
+            <TextView android:textSize="9.0sp" android:textColor="@color/selector_edit_image_rate_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="16:9" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0dp" android:textColor="#ff555555" android:id="@id/attention" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:text="@string/choose_sdcard_dialog_attention" />
+    <TextView android:textSize="14.0dp" android:textColor="#ff999999" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/choose_sdcard_dialog_attention_msg" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp">
+        <TextView android:textSize="14.0sp" android:id="@id/dialog_confirm" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="24.0dp" android:text="@string/choose_sdcard_dialog_ok" android:layout_toLeftOf="@id/dialog_cancel" />
+        <TextView android:textSize="14.0sp" android:id="@id/dialog_cancel" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/choose_sdcard_dialog_refuse" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+</LinearLayout>

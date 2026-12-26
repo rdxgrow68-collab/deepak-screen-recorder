@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/float_window_preview" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <ImageView android:layout_gravity="right|top" android:id="@id/float_window_preview_close" android:visibility="gone" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_float_window_preview_close" />
+    <ImageView android:layout_gravity="left|bottom" android:id="@id/float_window_picture_setting" android:visibility="gone" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_float_window_preview_switch_camera" />
+    <ImageView android:layout_gravity="right|bottom" android:id="@id/float_window_preview_scale" android:visibility="gone" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_float_window_preview_scale" />
+</FrameLayout>

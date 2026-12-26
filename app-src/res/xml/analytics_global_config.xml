@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resource
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <string name="ga_trackingId" translatable="false">UA-90268323-6</string>
+    <string name="ga_appName" translatable="false">@string/app_name</string>
+    <integer name="ga_dispatchPeriod" translatable="false">1800</integer>
+    <bool name="ga_dryRun" translatable="false">false</bool>
+    <bool name="ga_anonymizeIp" translatable="false">false</bool>
+    <string name="ga_sampleFrequency" translatable="false">100.0</string>
+    <bool name="ga_autoActivityTracking" translatable="false">true</bool>
+    <screenName name="com.tianxingjian.screenshot.ui.activity.HomeActivity">HOME</screenName>
+    <screenName name="com.tianxingjian.screenshot.ui.activity.MainActivity">MAIN</screenName>
+    <screenName name="com.tianxingjian.screenshot.ui.activity.CountingDownActivity">EXT</screenName>
+    <screenName name="com.tianxingjian.screenshot.ui.activity.NotifyActionActivity">NOTIFICATION ACTION</screenName>
+    <screenName name="com.tianxingjian.screenshot.ui.activity.RecordPreviewActivity">VIDEO PREVIEW</screenName>
+    <screenName name="com.tianxingjian.screenshot.ui.activity.ScreenshotPreviewActivity">IMAGE PREVIEW</screenName>
+</resource>

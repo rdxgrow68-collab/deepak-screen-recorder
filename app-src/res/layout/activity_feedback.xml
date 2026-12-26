@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_feedback_toolbar" />
+    <RadioGroup android:orientation="horizontal" android:id="@id/rg_category" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:orientation="vertical" android:background="@drawable/shape_inbox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="12.0dp">
+        <EditText android:textSize="16.0sp" android:textColor="@color/colorMainText" android:textColorHint="@color/colorUnableContent" android:gravity="start|top" android:id="@id/et_content" android:background="@color/colorTran" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="160.0dp" android:hint="@string/feedback_content_hint" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal" android:id="@id/ll_pictures" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <ImageView android:id="@id/ic_add" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_feedback_add_picture" />
+        </LinearLayout>
+    </LinearLayout>
+    <EditText android:textSize="16.0sp" android:textColor="@color/colorMainText" android:textColorHint="@color/colorUnableContent" android:gravity="start|center" android:id="@id/et_contact" android:background="@drawable/shape_inbox" android:padding="6.0dp" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_margin="12.0dp" android:hint="@string/feedback_contact_hint" />
+    <com.google.android.material.checkbox.MaterialCheckBox android:layout_gravity="start" android:id="@id/checkbox" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="@string/upload_log" android:layout_marginStart="12.0dp" />
+    <Button android:textSize="16.0sp" android:textColor="@color/colorWhite" android:layout_gravity="center_horizontal" android:id="@id/btn_submit" android:background="@drawable/feedback_submit_btn" android:layout_width="300.0dp" android:layout_height="wrap_content" android:layout_marginTop="18.0dp" android:text="@string/feedback_submit" />
+</LinearLayout>

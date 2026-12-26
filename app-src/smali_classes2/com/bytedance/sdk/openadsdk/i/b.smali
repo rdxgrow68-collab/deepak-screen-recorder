@@ -1,0 +1,10 @@
+.class public interface abstract Lcom/bytedance/sdk/openadsdk/i/b;
+.super Ljava/lang/Object;
+
+
+# virtual methods
+.method public abstract a()V
+.end method
+
+.method public abstract a(ZILjava/lang/String;)V
+.end method

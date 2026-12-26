@@ -1,0 +1,97 @@
+.class public final Lcom/mbridge/msdk/nativex/R$id;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/mbridge/msdk/nativex/R;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "id"
+.end annotation
+
+
+# static fields
+.field public static final mbridge_full_animation_content:I = 0x7f0a0375
+
+.field public static final mbridge_full_animation_player:I = 0x7f0a0376
+
+.field public static final mbridge_full_iv_close:I = 0x7f0a0377
+
+.field public static final mbridge_full_pb_loading:I = 0x7f0a0378
+
+.field public static final mbridge_full_player_parent:I = 0x7f0a0379
+
+.field public static final mbridge_full_rl_close:I = 0x7f0a037a
+
+.field public static final mbridge_full_rl_playcontainer:I = 0x7f0a037b
+
+.field public static final mbridge_full_tv_display_content:I = 0x7f0a037c
+
+.field public static final mbridge_full_tv_display_description:I = 0x7f0a037d
+
+.field public static final mbridge_full_tv_display_icon:I = 0x7f0a037e
+
+.field public static final mbridge_full_tv_display_title:I = 0x7f0a037f
+
+.field public static final mbridge_full_tv_feeds_star:I = 0x7f0a0380
+
+.field public static final mbridge_full_tv_install:I = 0x7f0a0381
+
+.field public static final mbridge_interstitial_pb:I = 0x7f0a0382
+
+.field public static final mbridge_iv_pause:I = 0x7f0a038c
+
+.field public static final mbridge_iv_play:I = 0x7f0a038d
+
+.field public static final mbridge_iv_playend_pic:I = 0x7f0a038e
+
+.field public static final mbridge_iv_sound:I = 0x7f0a038f
+
+.field public static final mbridge_iv_sound_animation:I = 0x7f0a0390
+
+.field public static final mbridge_ll_loading:I = 0x7f0a0394
+
+.field public static final mbridge_ll_playerview_container:I = 0x7f0a0395
+
+.field public static final mbridge_my_big_img:I = 0x7f0a03a2
+
+.field public static final mbridge_native_pb:I = 0x7f0a03a9
+
+.field public static final mbridge_native_rl_root:I = 0x7f0a03aa
+
+.field public static final mbridge_nativex_webview_layout:I = 0x7f0a03ab
+
+.field public static final mbridge_nativex_webview_layout_webview:I = 0x7f0a03ac
+
+.field public static final mbridge_progress:I = 0x7f0a03b4
+
+.field public static final mbridge_rl_mediaview_root:I = 0x7f0a03c9
+
+.field public static final mbridge_textureview:I = 0x7f0a03e5
+
+.field public static final mbridge_video_common_alertview_cancel_button:I = 0x7f0a0402
+
+.field public static final mbridge_video_common_alertview_confirm_button:I = 0x7f0a0403
+
+.field public static final mbridge_video_common_alertview_contentview:I = 0x7f0a0404
+
+.field public static final mbridge_video_common_alertview_contentview_scrollview:I = 0x7f0a0405
+
+.field public static final mbridge_video_common_alertview_private_action_button:I = 0x7f0a0406
+
+.field public static final mbridge_video_common_alertview_titleview:I = 0x7f0a0407
+
+.field public static final mbridge_view_cover:I = 0x7f0a040e
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

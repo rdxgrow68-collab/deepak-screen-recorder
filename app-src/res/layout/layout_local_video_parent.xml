@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:orientation="vertical" android:focusable="false" android:clickable="true" android:layout_width="match_parent" android:layout_height="36.0dp" android:layout_margin="8.0dp" android:foreground="@drawable/ripple_normal_bg"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="#333" android:ellipsize="start" android:gravity="center_vertical" android:id="@id/tv_title" android:background="#f0f0f0" android:layout_width="match_parent" android:layout_height="match_parent" android:maxLines="1" android:singleLine="true" android:paddingStart="6.0dp" android:paddingEnd="6.0dp" />
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tianxingjian.screenshot.ui.view.TimerView android:textSize="@dimen/record_start_timer" android:textColor="@color/record_start_timer" android:gravity="center" android:id="@id/root_view" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,14 @@
+.class public final synthetic Lv/p0;
+.super Ljava/lang/Object;
+
+
+# direct methods
+.method public static bridge synthetic a(Ljava/lang/String;)[Landroid/graphics/fonts/FontVariationAxis;
+    .locals 0
+
+    invoke-static {p0}, Landroid/graphics/fonts/FontVariationAxis;->fromFontVariationSettings(Ljava/lang/String;)[Landroid/graphics/fonts/FontVariationAxis;
+
+    move-result-object p0
+
+    return-object p0
+.end method

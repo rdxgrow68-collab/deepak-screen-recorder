@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <group android:checkableBehavior="none">
+        <item android:icon="@drawable/selector_menu_upgrade_pro" android:id="@id/nav_upgrade_pro" android:visible="false" android:title="@string/upgrade_pro" />
+        <item android:icon="@drawable/ic_settings_common_problems" android:id="@id/nav_help" android:title="@string/common_problems" app:actionLayout="@layout/layout_unread" />
+        <item android:icon="@drawable/ic_settings_feedback" android:id="@id/nav_feedback" android:title="@string/feedback" />
+        <item android:icon="@drawable/ic_settings_5stars" android:id="@id/nav_5_stars" android:visible="false" android:title="@string/rate_us" />
+        <item android:icon="@drawable/ic_settings_share" android:id="@id/nav_share_app" android:title="@string/share_app" />
+        <item android:icon="@drawable/ic_settings_about_us" android:id="@id/nav_about_us" android:title="@string/about_us" />
+        <item android:icon="@drawable/selector_youtube" android:id="@id/nav_youtube" android:visible="false" android:title="@string/to_youtube" />
+        <item android:icon="@drawable/selector_nav_translation" android:id="@id/nav_translation" android:title="@string/join_translation_plan" />
+        <item android:icon="@drawable/ic_more_app" android:id="@id/nav_more_app" android:title="@string/more_app" />
+    </group>
+</menu>

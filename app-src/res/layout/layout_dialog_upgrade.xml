@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0sp" android:textColor="#cc000000" android:id="@id/upgrade_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/upgrade_title" />
+    <TextView android:textSize="12.0sp" android:textColor="#cc000000" android:id="@id/upgrade_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:lineSpacingExtra="4.0dp" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+        <TextView android:textSize="14.0sp" android:textColor="#66000000" android:id="@id/upgrade_not_now" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/not_now" android:layout_marginEnd="24.0dp" android:layout_toStartOf="@id/upgrade_now" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/colorPrimary" android:id="@id/upgrade_now" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/upgrade" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</LinearLayout>

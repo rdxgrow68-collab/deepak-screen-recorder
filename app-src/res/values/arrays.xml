@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="al_exo_playback_speeds">
+        <item>0.25x</item>
+        <item>0.5x</item>
+        <item>0.75x</item>
+        <item>@string/al_exo_controls_playback_speed_normal</item>
+        <item>1.25x</item>
+        <item>1.5x</item>
+        <item>2x</item>
+    </string-array>
+    <integer-array name="al_exo_speed_multiplied_by_100">
+        <item>25</item>
+        <item>50</item>
+        <item>75</item>
+        <item>100</item>
+        <item>125</item>
+        <item>150</item>
+        <item>200</item>
+    </integer-array>
+    <string-array name="audio_record">
+        <item>@string/open</item>
+        <item>@string/close</item>
+        <item>@string/close_once</item>
+    </string-array>
+    <string-array name="exo_playback_speeds">
+        <item>0.25x</item>
+        <item>0.5x</item>
+        <item>0.75x</item>
+        <item>@string/exo_controls_playback_speed_normal</item>
+        <item>1.25x</item>
+        <item>1.5x</item>
+        <item>2x</item>
+    </string-array>
+    <integer-array name="exo_speed_multiplied_by_100">
+        <item>25</item>
+        <item>50</item>
+        <item>75</item>
+        <item>100</item>
+        <item>125</item>
+        <item>150</item>
+        <item>200</item>
+    </integer-array>
+    <string-array name="feedback_category">
+        <item>@string/feedback_category_0</item>
+        <item>@string/feedback_category_1</item>
+    </string-array>
+    <string-array name="home_tab">
+        <item>@string/home_tab_records</item>
+        <item>@string/picture</item>
+        <item>@string/edit</item>
+        <item>@string/home_tab_settings</item>
+    </string-array>
+    <string-array name="live_save_part">
+        <item>@string/live_save_part_no_interception</item>
+        <item>10s</item>
+        <item>15s</item>
+        <item>20s</item>
+        <item>30s</item>
+    </string-array>
+    <string-array name="location">
+        <item>@string/internal_storage</item>
+        <item>@string/sdcard</item>
+    </string-array>
+    <string-array name="orientation">
+        <item>@string/auto</item>
+        <item>@string/portrait</item>
+        <item>@string/landscape</item>
+    </string-array>
+    <string-array name="show_touches">
+        <item>@string/close</item>
+        <item>@string/recording_only</item>
+        <item>@string/always</item>
+    </string-array>
+    <string-array name="the_rings">
+        <item>@string/incoming_call_ringtone</item>
+        <item>@string/alarm_ringtone</item>
+        <item>@string/notification_ringtone</item>
+    </string-array>
+    <string-array name="timer_count">
+        <item>@string/close</item>
+        <item>@string/time_3s</item>
+        <item>@string/time_5s</item>
+    </string-array>
+    <string-array name="video_bps">
+        <item>@string/auto_recommend</item>
+        <item>24Mbps</item>
+        <item>16Mbps</item>
+        <item>14Mbps</item>
+        <item>12Mbps</item>
+        <item>8Mbps</item>
+        <item>6Mbps</item>
+        <item>5Mbps</item>
+        <item>4Mbps</item>
+        <item>2.5Mbps</item>
+        <item>1.5Mbps</item>
+        <item>1Mbps</item>
+    </string-array>
+    <string-array name="video_fps">
+        <item>@string/auto_recommend</item>
+        <item>120FPS</item>
+        <item>90FPS</item>
+        <item>60FPS</item>
+        <item>50FPS</item>
+        <item>40FPS</item>
+        <item>30FPS</item>
+        <item>25FPS</item>
+        <item>20FPS</item>
+        <item>15FPS</item>
+    </string-array>
+    <string-array name="video_resolution">
+        <item>1080P</item>
+        <item>720P</item>
+        <item>480P</item>
+        <item>360P</item>
+        <item>240P</item>
+        <item>@string/dev_resolution</item>
+        <item>1440P(2K)</item>
+    </string-array>
+</resources>

@@ -1,0 +1,30 @@
+.class final Lcom/google/android/play/core/assetpacks/zzaq;
+.super Lcom/google/android/play/core/assetpacks/zzal;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/google/android/play/core/assetpacks/zzal<",
+        "Ljava/lang/Void;",
+        ">;"
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>(Lcom/google/android/play/core/assetpacks/zzaw;Lcom/google/android/play/core/tasks/zzi;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/google/android/play/core/tasks/zzi<",
+            "Ljava/lang/Void;",
+            ">;)V"
+        }
+    .end annotation
+
+    invoke-direct {p0, p1, p2}, Lcom/google/android/play/core/assetpacks/zzal;-><init>(Lcom/google/android/play/core/assetpacks/zzaw;Lcom/google/android/play/core/tasks/zzi;)V
+
+    return-void
+.end method

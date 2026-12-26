@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:padding="16.0dp" android:layout_width="360.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="18.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/time_settings_title" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.contrarywind.view.WheelView android:id="@id/hour" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" app:wheelview_textSize="18.0sp" />
+        <com.contrarywind.view.WheelView android:id="@id/minute" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" app:wheelview_textSize="18.0sp" />
+        <com.contrarywind.view.WheelView android:id="@id/second" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" app:wheelview_textSize="18.0sp" />
+    </LinearLayout>
+    <TextView android:textColor="@android:color/holo_red_light" android:id="@id/warning_text" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/recording_duration" android:layout_weight="1.0" />
+    <LinearLayout android:gravity="end" android:layout_gravity="end" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp">
+        <TextView android:enabled="true" android:textSize="18.0sp" android:textColor="@color/pickerview_confirm_color" android:id="@id/cancel" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dialog_cancel" android:paddingStart="12.0dp" android:paddingEnd="12.0dp" />
+        <TextView android:enabled="true" android:textSize="18.0sp" android:textColor="@color/pickerview_confirm_color" android:id="@id/start" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:text="@string/record" android:paddingStart="12.0dp" android:paddingEnd="12.0dp" />
+    </LinearLayout>
+</LinearLayout>

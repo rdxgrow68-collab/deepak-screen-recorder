@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/container" android:paddingBottom="@dimen/dialog_padding_bottom" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/hsv_all_height" android:layout_marginTop="32.0dp">
+        <ImageView android:id="@id/img_hue" android:layout_width="@dimen/hue_alpha_width" android:layout_height="@dimen/hsv_height" android:src="@drawable/hue_list" android:scaleType="fitXY" android:layout_centerVertical="true" android:layout_marginStart="@dimen/space" android:layout_toEndOf="@id/color_plate" />
+        <ImageView android:id="@id/img_alpha_bottom" android:layout_width="@dimen/hue_alpha_width" android:layout_height="@dimen/hsv_height" android:src="@drawable/alpha_bottom_drawable" android:scaleType="fitXY" android:layout_centerVertical="true" android:layout_marginStart="@dimen/space" android:layout_toEndOf="@id/img_hue" />
+        <View android:id="@id/view_overlay" android:layout_width="@dimen/hue_alpha_width" android:layout_height="@dimen/hsv_height" android:layout_centerVertical="true" android:layout_marginStart="@dimen/space" android:layout_toEndOf="@id/img_hue" />
+        <ImageView android:id="@id/hue_cursor" android:layout_width="15.0dp" android:layout_height="15.0dp" android:src="@drawable/cursor" android:scaleType="matrix" />
+        <ImageView android:id="@id/alpha_Cursor" android:layout_width="15.0dp" android:layout_height="15.0dp" android:src="@drawable/cursor" android:scaleType="matrix" />
+        <com.tianxingjian.screenshot.ui.view.colorpicker.ColorPlateView android:id="@id/color_plate" android:layout_width="@dimen/hsv_height" android:layout_height="@dimen/hsv_width" android:layout_centerVertical="true" android:layout_marginStart="@dimen/space" />
+        <ImageView android:id="@id/plate_cursor" android:layout_width="15.0dp" android:layout_height="15.0dp" android:src="@drawable/img_plate_cursor" android:scaleType="matrix" />
+    </RelativeLayout>
+</LinearLayout>

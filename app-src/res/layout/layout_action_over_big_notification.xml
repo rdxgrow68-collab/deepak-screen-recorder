@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="256.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_notify_top" />
+    <ImageView android:id="@id/action_over_thumb" android:layout_width="match_parent" android:layout_height="140.0dp" android:scaleType="centerCrop" android:layout_weight="1.0" />
+    <include layout="@layout/layout_notify_bottom" />
+</LinearLayout>

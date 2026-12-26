@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_tool_bar" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <WebView android:id="@id/wbv" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ProgressBar android:id="@id/pbr" android:layout_width="match_parent" android:layout_height="2.0dp" android:progressDrawable="@drawable/progressbar_drawable" style="?android:progressBarStyleHorizontal" />
+        <ProgressBar android:id="@id/screen_loading_root" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="36.0dp" android:maxHeight="36.0dp" android:minWidth="36.0dp" android:minHeight="36.0dp" android:layout_centerInParent="true" android:indeterminateTint="@color/colorPrimary" android:indeterminateTintMode="src_atop" style="@style/Base.Widget.AppCompat.ProgressBar" />
+        <ViewStub android:id="@id/vsb" android:layout="@layout/layout_fail_pager" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </RelativeLayout>
+</LinearLayout>

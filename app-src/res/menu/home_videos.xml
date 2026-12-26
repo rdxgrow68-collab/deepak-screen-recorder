@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_menu_battery_optimization" android:id="@id/nav_battery_optimization" android:title="@string/permission_battery_optimization_title" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_menu_pro" android:id="@id/nav_pro" android:visible="false" android:title="@string/upgrade_pro" app:showAsAction="always" />
+</menu>

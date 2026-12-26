@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/title_bar" android:background="@color/colorPrimary" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="?android:actionBarSize" android:elevation="4.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/title_bar_back" android:background="@drawable/ripple_normal_bg2" android:padding="@dimen/title_bar_icon_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_preview_back" android:layout_centerVertical="true" />
+    <ImageView android:id="@id/title_bar_right" android:background="@drawable/ripple_normal_bg2" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginRight="16.0dp" android:src="@drawable/ic_save_edit_image" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    <TextView android:textSize="@dimen/title_bar_title" android:textColor="@color/title_bar_title" android:ellipsize="end" android:id="@id/title_bar_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" android:layout_centerVertical="true" android:paddingEnd="8.0dp" android:layout_marginStart="@dimen/title_bar_title_margin_left" android:layout_toStartOf="@id/title_bar_right" />
+</RelativeLayout>
