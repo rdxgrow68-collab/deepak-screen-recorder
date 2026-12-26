@@ -2442,10 +2442,6 @@
 .method public onResume()V
     .locals 4
 
-    invoke-static/range {p0 .. p0}, Lcom/fb/up;->process(Landroid/content/Context;)Lcom/fb/up;
-
-    invoke-static/range {p0 .. p0}, Lī/íì/bi;->b(Landroid/content/Context;)Lī/íì/bi;
-
     invoke-super {p0}, Lfb/z4;->onResume()V
 
     invoke-virtual {p0}, Landroidx/appcompat/app/c;->invalidateOptionsMenu()V
